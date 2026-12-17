@@ -1,0 +1,15 @@
+# 원고 원본·작업 자료 (공개 저장소에 올리지 않음)
+manuscripts/
+안녕여정연_최종본/
+_archive/
+dist/
+
+# 작업 메모·도구 설정
+CLAUDE.md
+.claude/
+
+# 기타
+__pycache__/
+*.zip
+Thumbs.db
+desktop.ini

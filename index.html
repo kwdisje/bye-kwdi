@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="site-title" content="안녕, 여정연">
+<title>안녕, 여정연</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- 이 파일은 build.py 가 생성합니다. 직접 고치지 말고 pages/ · site.json 을 수정하세요. -->
+<section class="page" id="page-Main" data-bg="#F2EBDD" hidden>
+<div class="page-inner page-inner--main">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+</div>
+</header>
+
+<main class="cover">
+<h1 class="cover__title">안녕, 여정연</h1>
+<hr class="cover__line">
+<div class="cover__body">
+<!-- 방명록 입력: 연결 정보는 아래 data- 속성. data-api 가 비어 있으면 예시 글이 보이는 임시 화면으로 동작한다.
+     data-api       응답 시트에 붙인 Apps Script 웹 앱 주소 (https://script.google.com/macros/s/…/exec) — 보내기·목록 읽기
+     data-form-url  구글 폼 주소 — 전송이 안 될 때 보여 주는 보조 창구 (기관망에서는 막혀 있음) -->
+<section class="guestbook" aria-labelledby="guestbook-title"
+  data-api="https://script.google.com/macros/s/AKfycbxwJ-SYA4KTAHuKnktpb7ypqQz_Q_ZjHeKOQDgs7MevdsxEGZQki7boBPwvb9eJLpsE/exec"
+  data-form-url="https://docs.google.com/forms/d/e/1FAIpQLScgdAsf_HqMv2beq_4nxAdHno3jRAHkSt884v7CjSMQ8IceIQ/viewform">
+<h2 class="guestbook__title" id="guestbook-title">남기는 말</h2>
+<p class="guestbook__note">여정연에 남기고 싶은 말을 적어 주세요. 남긴 말은 아래 방명록에 바로 나타나요. 링크를 아는 분은 누구나 볼 수 있어요.</p>
+<form class="guestbook__form" novalidate>
+<label class="guestbook__field"><span class="guestbook__label">이름</span><input name="name" maxlength="30" autocomplete="name" required></label>
+<label class="guestbook__field guestbook__field--message"><span class="guestbook__label">남기는 말</span><textarea name="message" rows="5" maxlength="1000" required></textarea></label>
+<input class="guestbook__hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="guestbook__actions">
+<p class="guestbook__status" role="status"></p>
+<button type="submit" class="guestbook__submit">남기기</button>
+</div>
+</form>
+</section>
+<div class="cover__side">
+<figure class="cover__figure">
+<img src="images/00_main/introduce.png" alt="함께 떠날 사람들 — 연구원 건물 단면 그림. 112호 지은, 110호 예진·유빈, B124호 소현·은결·유민·효진·회정, 계단 위 공동의장 승연." width="1500" height="1080">
+</figure>
+<a class="cover__next" href="#Editorial">
+<span class="cover__num">01</span>
+<span class="cover__label">지나가며 작별 인사하기 →</span>
+</a>
+</div>
+</div>
+<section class="guestbook-wall" aria-labelledby="guestbook-wall-title">
+<h2 class="guestbook-wall__title" id="guestbook-wall-title">남겨진 말</h2>
+<div class="guestbook__list" role="list"></div>
+<button type="button" class="guestbook__more" hidden>더 보기</button>
+</section>
+</main>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Editorial" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section class="hero">
+<p class="hero-num">01</p>
+<h1 style="margin: 20px 0 24px; font-size: clamp(40px, 6.5vw, 80px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; word-break: keep-all">지나가며<br>작별 인사하기</h1>
+<p class="hero-author">지은</p>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px">
+<div class="prose" style="max-width: 720px">
+<p>안녕하세요. 한국여성정책연구원에서 일하고 있는 신지은입니다. 이 한마디가 익숙해지다니 새삼 신기합니다. 처음 출근할 때만 해도, 저는 셔츠에 마이에… 거의 정장 차림이었습니다. 그런데 지금은 아주 편안한 차림새입니다. 슬리퍼도 구비해두었습니다. 면접을 보러 도착했을 때, 입구의 나무들부터 눈에 들어왔습니다. 나무 터널을 지나가고 나면 나오는 벽돌 건물이 바깥과는 따로 선 비밀 공간 같다고 느꼈습니다. 지금도 그 나무터널 아래 서 건물을 바라보는 걸 좋아합니다.</p>
+<p>출퇴근을 반복할수록 연구원 곳곳을 알아가기 시작했습니다. 만약 혼자였더라면 사무실에 머물렀을 것 같은데, 저에겐 좋은 동기 선생님들이 계셨습니다. 선생님들과 산책하고, 웃고 떠들며 이상하게 이 공간에 대한 관심이 생기기 시작했습니다. 그것은 사람이 좋아서라고만 할 수도 없고, 이 공간이 아름다워서라고 할 수도 없는 복합적인 감정입니다.</p>
+<p>정부의 1.29 공급대책 이후 여성정책연구원이 이전한다는 게 기정 사실화 되었습니다. 오랜 세월이 쌓인 이곳이 사라진다는 게 안타깝습니다. 공공기관인 동시에 오랜 시간 이 자리를 지켜왔기 때문에, 마치 국립공원처럼 유지된 울창한 나무들과 빈 공간들의 여유가 좋습니다. 태어난 이래 항상 공동주택에 살아온 저에게 군데군데 숨 쉴 빈 공간이 있는 곳은 처음이라고 해야 할까요. 이 넓은 부지를 차지할 수 있는 조건들에 감사함을 느낄 정도였습니다. 그런데 이곳이 사라지면 다시 엄청난 밀집도의 주택이 들어온다고 하니 마음이 조금 답답해집니다.</p>
+<p>연구원 건너편 서울 기록원에서 우연히 을지로 골목과 소규모 공장을 아카이빙한 프로젝트를 보자 저도 여성정책연구원을 그렇게 아카이빙 해보고 싶어졌습니다. 이 기획을 시작했을 때, 저는 외부자도 아니고, 그렇다고 당사자도 아닌 인턴이었습니다. 이 오묘한 위치가 주는 특이성이 있습니다. 제 계약 기간 동안에 이곳이 사라지진 않을 것이고, 공간에 애착을 갖기엔 만난 지 얼마 안 된 곳이기도 했습니다. 그러면 이렇게 애매한 위치에서 아카이빙을 한다면 어떤 기획이 가능할지 고민이 되기 시작했습니다.</p>
+<p>가장 먼저 함께 시간을 보내는 선생님들께 제안했습니다. 이곳을 떠올릴 때, 저 혼자 덩그러니 있지 않습니다. 주 5일을 꼬박꼬박 얼굴 마주하는 선생님들을 빼면 이 공간은 아무것도 아닙니다. 반대로 선생님들을 이야기할 때도 이 공간을 빼놓을 수 없습니다. 우리는 여기서 만났으니까요. 그렇기에 우리가 보는 공간과, 공간 그 자체, 그리고 이 공간을 기록하게 만든 사회적 맥락까지 다층적으로 다뤄보고 싶었습니다.</p>
+<p>낡은 것, 오래된 것, 가루가 떨어지는 주차장, ‘알람발브’와 같은 옛 맞춤법, 기울어 떨어진 도서관의 글자, 낡은 책 뒤에 붙어있는 도서 대출 카드들. 이것들은 낯설기도 하지만, 또 동시에 겪은 적 없는 일상에 대한 향수를 주기도 합니다. <a href="#Objects">소현과 유빈</a>은 연구원을 돌아다니며 남겨진 혹은 남겨질 것들을 찾았습니다. 언젠가 쓰였을 현판, 플로피 디스크와 도서 카드, 한 켠에 삭아가고 있는 백엽상. 이것들의 쓰임새를 생각하고 남겨질 것과 떠나갈 것을 생각해 봅니다. 쌉싸름하고도 다정한 글을 따라 읽으면 연구원 이전을 마주하는 마음을 들여다볼 수 있게 됩니다.</p>
+<p>다음은 <a href="#Interview">인터뷰 글</a>입니다. 지은, 예진, 승연은 원내 선생님들 네 분과 이야기를 나눴습니다. 공간에 대한 애정, 이곳에서 쌓은 추억, 연구원 이전의 의미까지 각자에게 이곳이 어떤 공간인지 살펴볼 수 있었습니다. 지면에 담지는 못하지만, 점심 식사 자리에서 오고 가는 질문에도, 한숨 돌리러 산책을 가는 발걸음에도 각각의 추억과 생각이 담겨있을 것입니다. 인터뷰 글을 통해 공간에 대한 생각과 감정을 환기하고 싶었습니다.</p>
+<p>인터뷰 글에는 다정한 추억만이 담겨있지는 않습니다. 갑작스레 결정된 주택공급과 연구원 이전에는 수많은 맥락이 얽혀있습니다. <a href="#Vanishing">승연</a>은 이곳에 얽힌 ‘여성’이란 이름에 집중합니다. 중앙에서 결정했다는 이유로 쉽게 지워지는 목소리들이 있습니다. 여성사 박물관도, 여성정책연구원도, 이 건너편에 있는 서울혁신파크도 마찬가지입니다. 효율적이며 다수를 위한 결정처럼 보이는 한 줄의 결론에는 담길 수 없는 사람들의 목소리가 있습니다. 이 글을 통해 기관 이전이 한 명의 노동자에게 어떤 의미인지, 그렇게 지워진 목소리는 무엇인지 돌아보고자 합니다.</p>
+<p>정부는 여성정책연구원을 밀고 공공주택을 공급하겠다 약속했습니다. 주택 공급의 대상으로 자주 지목되는 ‘청년’ 당사자들인 저희에게 이곳을 헐고 주택을 짓는다는 게 무슨 의미일지 생각해 보게 됩니다. <a href="#Vacant">은결</a>은 모든 것을 밀어버린 백지에서만 가능한 상상력과 변화에 대해 의문을 표합니다. 재개발과 신도시가 상상의 끝인 한국 사회에 다른 방식의 길을 열어보는 질문을 던집니다. 넓고 큰 공공 부지에는 아파트만이 들어올 수 있는 것일까요? 정말 이곳을 새롭게 재구성한다면 다른 대안은 없는 걸까요? 이 글을 읽다 보면 저 너머의 상상을 해보게 됩니다.</p>
+<p>무거운 마음으로만 이 프로젝트를 진행하지는 않았습니다. 다시 한번 이 공간을 둘러보려고 합니다. 우리의 탐험가이자 산책가인 <a href="#Walk">예진</a>은 저희에게 뒷산으로 가는 길이 있다는 걸 알려준 장본인입니다. 틈틈이 산책하고 공간을 살펴보며 발견한 순간과 경로들에는 애정이 담겨있습니다. 이곳이 헐어 없어진다 하더라도 계절별로 남긴 사진을 비롯해 이곳을 디뎠던 발걸음은 많은 것을 기억하도록 도와주겠지요. 산뜻한 이별이란 건 없을지 몰라도, 이 공간을 애정하는 마음을 담아낸 글입니다.</p>
+<p>지나가며 작별 인사를 한다는 제목은 프로젝트를 시작할 때 떠올렸습니다. 오래 머물지 않았기에, 곧 떠날 것이기에 지나가며 작별 인사를 한다는 말이 어울릴 것 같았습니다. 지금은 또 하나의 마음이 덧붙습니다. 저를 비롯한 현재 청년 세대에게 변하지 않고 자리를 지켜주는 것은 그리 많지 않습니다. 모래 놀이터는 우레탄 놀이터로 바뀌고, 다녔던 초등학교에는 본 적 없는 체육관이 생깁니다. 아파트 외벽은 덧칠해지고 옆집 가족은 다른 곳으로 이사 갑니다. 어디를 가더라도 이곳이 변하지 않고 남아 있을 거란 기대라는 걸 크게 하지 않게 됩니다. 낡은 것은 쉬이 버려지고, 새로운 것은 이 세계에 너무나 많으니까요. 어느 것에도 마음을 주기 어려워집니다.</p>
+<p>어느 시대나 종말에 대한 예언은 있었겠지만, 이 시대의 종말은 예언보다는 피할 수 없는 통보에 가깝습니다. 이 세계마저 오래 머무를 곳이 아니란 생각을 할 때가 있습니다. 그렇지만 비관만으로 살아가기엔 세상엔 여전히 아름답게 자기 자리를 지켜주는 것들이 있습니다. 출근할 때 색깔을 바꾸며 반겨주는 나무들이 그렇고, 웃으며 인사를 나누는 동료들이 그렇습니다. 밝은 낙관만으로 이것들이 영원할 거라 믿을 수 없고, 내가 서있는 곳은 지나가리라 생각하게 됩니다. 그렇기에 공들인 작별 인사가 중요합니다. 지나가는 것들에 쉽게 손을 놓지 않고, 간편한 회의로 매듭짓지 않도록 말이죠. 그러니 우리의 글들은 스윽 지나가되, 정성 들인 작별 인사입니다. 안녕, 여정연.</p>
+</div>
+</section>
+
+<nav class="pager" aria-label="다음 글">
+<div class="pager__in">
+<a class="pager__link pager__link--next" href="#Objects"><span class="pager__num">02</span><span class="pager__title">남겨진 것들은 어디로 가나</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial" aria-current="page"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Objects" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section class="hero">
+<p class="hero-num">02</p>
+<h1 style="margin: 20px 0 24px; font-size: clamp(40px, 6.5vw, 80px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; word-break: keep-all">남겨진 것들은<br>어디로 가나</h1>
+<p class="hero-author">유빈 · 소현</p>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 64px; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<div class="prose" style="flex: 1 1 560px; min-width: 0; max-width: 720px">
+<p style="font-size: 22px; line-height: 1.85; font-weight: 700; color: var(--green)">이별, 왜 이 단어를 곱씹을 때면 항상 남겨진 쪽이 된 것 같을까. 그건 아마도 당신이 나로부터 성큼 몇 걸음을 떨어지는 것, 그리고 당신과 내가 한 걸음씩 서로에게서 물러서는 것의 거리가 별 다르지 않기 때문일지도 모른다. 서로를 남겨두는 일.</p>
+<p>장소와 이별을 한다는 건 어떤 걸까. 정 붙인 곳을 떠날 때 우리에게는 무엇이 남게 될까. 인턴으로, 기간제 교사로, 다시 위촉연구원으로. 불안정함만을 공통분모로 삼을 수 있는 일자리를 전전하면서, 어느 한 곳으로부터 다른 곳으로 이리저리 스스로를 기꺼이 내던지면서, 나의 의사와 무관하게 고정된 모든 마지막 날에 막연히 그런 느낌을 받았다. 어쩌면 다시는 이곳에 올 일이 없을지도 몰라….</p>
+<p>이것은 사람 간의 이별과는 꽤나 다르겠지만, 사람과 장소 사이의 이별도 다른 형태로 서로에게 남겨두는 것들이 있으리라 믿는다. 여성정책연구원에서 위촉연구원으로 근무한 몇 개월, 또 한 번의 이별이 예고되어 있다. 어쩌면 이곳을 다시 찾을 길을 영원히 남겨두지 않은 채. 여정연이 세종으로 이전을 한다. 여정연‘도’ 서울을 떠난다. 우리는 여성정책연구원이 우리에게 남긴 것, 다르게는 우리가 여성정책연구원에게 두고간 것을 이곳에 쓴다. 그 중에서도, 이곳에 머물다 간 사람들의 손때가 묻은 것들에 대해 기록한다. 희미하게 살아 숨쉬던 것들에 대해.</p>
+<p>이 세상에는 내 것에도, 네 것에도 속하지 않는 다른 분류의 물건들이 존재한다고. 어떤 사람은 그를 내 것이라 여기며 아끼다 떠나고, 어떤 사람은 내 것이 아니라 말하며 투박하게 대하다 떠났다. 그리고 남겨진 것들. 가깝게 비유하자면, 학교를 채운 기물들 같은 것. 나의 것이 아니었지만 순간 나에게 속할 수 있었던 물건들이 가장 많았던 곳.</p>
+<p>‘맨 오른쪽 앞에서 세 번째’ 책걸상, ‘28번’의 사물함, ‘복도 청소 담당’의 대걸레, ‘도서부원’에게 주어진 도서관 열쇠. 우리는 스무 살의 봄을 앞두고 고등학교를 졸업했지만, 그것들은 모두 그곳에 남았다. 그리고 이제 그는 그 행방을 모른다. ‘내’ 책상은 새 주인이 생겼을까. ‘우리’ 교실은 여전히 3학년 1반 교실일까. 어쩌면 아무도 알 길이 없고, 알 필요 없다 느낄 사소한 행방들.</p>
+<p>여정연에 있는 대부분의 물건도 비슷한 분류에 속하지 않을까. ‘지하 1층 위촉연구원실 7번’ 모니터, ‘108호’에서 파밍한 모니터 거치대, ‘여유공간’의 라꾸라꾸…. 어떤 물건은 개인이 아닌 조직의 소유로 분류된다. 그러나 이 정의에 매우 애매한 측면도 있다는 것에 다들 동의할 것이다. ‘내 것’이지만, ‘나만 쓰는 것이 아니라는’ 모순. 지금처럼 이전이라든지 해체같은 조직의 존재적 위기 앞에서, 이들은 마치 운명을 함께하는 것 같다. 사무용 책상, 데스크탑, 캐비닛, 책장, 장서, 사무용 의자, 접이식 의자, 마이크, 갖가지 사무용품, 공기청정기, 그리고는 백엽상, 고물더미, 현판, 위촉연구원실 한켠의 트랜스젠더 플래그….</p>
+<p>남겨진 것들은 어디로 가나. 이전을 얼마 앞두지 않은 지금, 이것들은 철 지난 추억처럼 보이기도 하고 버려질 일만 남은 쓰레기 같기도 하다. 이것이 내 것도 아니고 네 것도 아닌 모순의 물건들이 다다르는 종착지일까? 그렇지만 26년의 젊은 날 이곳에 잠깐 머물렀던 우리에게는 분명 이 먼지투성이의 기관 소유물들을 하나 둘 찾아낼 때의 기쁨이 있었다.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="split">
+<figure style="flex: 1 1 440px; min-width: 0; margin: 0"><img class="photo" src="images/02_objects/print_hyeonpan.jpg" alt="‘발전하는 여성’ ‘노력하는 여성’ ‘꿈이 있는 여성’ 현판과 연구원 곳곳의 액자, 트랜스젠더 플래그를 모은 콜라주"></figure>
+<div class="prose split-text">
+<p><strong>발전하는 여성, 노력하는 여성, 꿈이 있는 여성.</strong> 여정연 곳곳에는 이런 말들이 걸려 있다. 처음 면접을 보러 들어온 어느 푸른 날, 이 새까맣고 힘찬 붓글씨를 마주하고 가슴이 술렁거렸다. 여성이 발전하고, 노력하고, 꿈을 갖는다는 것. 지금은 익숙하다 못해 흔하게 읽히지만, 누군가는 이 말을 써서 오래 보이는 곳에 걸어두고 싶었을 것이다. 아직 당연하지 않았던 것을 당연하게 만들고 싶었던 마음. 우리는 그로부터 한참 뒤에 이곳에 들어와 같은 문장을 읽었다. 이제 여정연이 자리를 옮기면, 새 건물에도 이 말을 걸어둘 벽이 있을까? 우리는 아직 그 행방을 모른다. 다만, 우리는 이 현판들을 사진으로 남겼다. 빛바랜 종이와 힘찬 글씨가 아직 한 액자 안에 있는 동안에.</p>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="split split--reverse">
+<div class="prose split-text">
+<p>겉보기엔 꼭 한약재 서랍처럼도 보이는 수납장. 작은 서랍을 열면 도서카드가 빼곡히 들어 있다. 손으로 써가며 책을 빌리던 시간들이 녹아 있는 도서 카드들. 책을 빌리고 돌려받던 기록을 담은 카드 한 장 한 장들은, 책이 다녀간 흔적을 고스란히 품은 채 수납장 안에 잠들어 있다. 책 한 권이 잠시동안 누군가의 것이 되었다가, 다시 모두의 것이 되는 순환. 그 사이를 기록하던 작은 종이들. 이제는 쓰이지 않는 카드들이 서랍 안에 그대로 있다. 책이 어디로 갔다가 언제 돌아왔는지는 꼼꼼히 기록해 두었으면서, 정작 이 카드들이 어디로 가게 될지는 알 수 없다. 우리는 떠날 때가 되어서야 이들을 돌아본다.</p>
+<p>색색의 플로피디스크들도 사무실 한 켠에 뽀얗게 먼지가 내려앉았다. 화면 속 저장 버튼으로는 익숙하지만, 정작 물건으로 마주하니 이제는 낯선 모양으로 보이기도 한다. 우리는 이 모양을 눌러 무언가를 저장하면서도 그것이 본래 무엇이었는지는 좀처럼 생각하지 않는다. 누군가는 이 작은 네모 안에 쓰던 글을 담고, 잃어버리지 않도록 챙겨두었을 것이다. 지금은 무엇이 담겼는지 열어보기도 어려운 물건. 책장에는 파란색이 초록빛으로 바랜 자료집들도 꽂혀 있다. 처음부터 이런 색은 아니었을 표지. 누군가에게는 막 나온 새 책이었을 것들.</p>
+<p>옛날에는 이런 자료를 만들었구나. 이런 곳에 글을 저장하고, 이런 기기로 일을 했구나. 물건을 들여다보며 우리가 없었던 여정연의 모습을 짐작했다. 오래되어 쓰지 않는다는 것과 더는 남겨둘 필요가 없다는 것은 같은 말일까. 그렇다고 모든 것을 짐에 넣어 가져갈 수 있을까. 떠날 준비를 하는 공간에서는 그동안 묻지 않아도 되었던 질문들이 생겨난다. 무엇을 남겨야 하는지 쉽게 말하기는 어렵지만, 무엇이 있었는지는 기억해두고 싶다.</p>
+</div>
+<figure style="flex: 1 1 440px; min-width: 0; margin: 0"><img class="photo" src="images/02_objects/print_objects.jpg" alt="도서카드 수납장, 오래된 전화기, 플로피디스크, 빛바랜 자료집, 손글씨 도서카드를 모은 콜라주"></figure>
+</div>
+</section>
+
+<section class="band">
+<div class="split">
+<figure style="flex: 1 1 440px; min-width: 0; margin: 0"><img class="photo" src="images/02_objects/print_baekyeopsang.jpg" alt="건물 바깥의 고물더미와 낡은 백엽상 콜라주"></figure>
+<div class="prose split-text">
+<p>온도와 습도를 재는 백엽상. 같은 물건 앞에서도 우리가 떠올리는 것은 달랐다. 배운 것 같기는 한데 한 번도 써본 적은 없다는 사람들, 아예 쓰임을 모르는 사람들. 그 곁에서 학교에 있던 백엽상을 떠올렸다. 과학 실습 시간에 안을 들여다보던 일, 주번이 되어 온도를 확인하러 가던 일. 백엽상을 살피던 선생님의 모습도 기억에 남아 있다. 누군가에게는 쓰임을 짐작해보아야 하는 낯선 물건이, 누군가에게는 잊고 있던 학교의 한 장면이기도 하다. 이 곳에서도 한때는 누군가 그 안을 들여다보았을까. 읽어낸 숫자는 어디에 적었을까. 내가 기억하는 풍경과 이 곳에서의 쓰임은 얼마나 닮아 있었을까.</p>
+<p>곁에 놓인 물건들도 저마다 다르게 눈에 들어왔을 것이다. 이름을 모르는 물건, 이름은 알아도 쓰는 법은 모르는 물건, 쓰던 때의 모습까지 기억나는 물건. 지금은 건물 바깥에 내놓인 채 먼지만 쌓여가고 있다. 무심코 고물더미라 불렀지만, 한때는 이것들이 있어야 하루의 일을 시작할 수 있었을지도 모른다. 시대가 변하며 더 빠르고 편리한 기기들이 들어오는 동안, 누군가의 손이 닿던 자리에서 조금씩 밀려났을 것들. 고장이 나서였을까, 그저 더는 찾는 사람이 없어서였을까. 이제는 조용히 쓸모를 잃고 먼지 아래서 낡아가고 있다.</p>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 96px">
+<div class="prose" style="max-width: 720px">
+<p>이 사물들은 여정연의 이주를 어떻게 맞이할까. 우리는 결말을 알기 전에 이곳을 떠나게 된다. 어렴풋한 직감은 어쩌면 이 공간을 향유했던 많은 이들이 이들의 마지막을 눈치채지 못 할지도 모르겠다는 것을 말하고 있다. 함께 세종으로 갈 것도. 다른 자리를 찾을 것도. 이번에 쓰임을 다할 것도 있을 것이다. 마나 지금은. 어느 것이 어디에 속하게 될지 알지 못한다. 그래서 이 사진들은 마지막 모습일 수도, 훗날 새 공간에서 다시 만날 물건들의 옛집 사진일 수도 있다.</p>
+<p>나의 것은 아니었지만, 내가 머무는 동안 늘 곁에 있었던 것들. 너무 오래 그곳에 있어서, 사람이 들여놓은 물건인데도 원래부터 그 자리에 있던 자연처럼 느껴졌던 것들. 우리는 잠시 이곳에 머무르고, 그보다 오래 머문 물건들을 담았다. 우리가 떠난 뒤에도 남을지. 우리처럼 이곳을 떠날지 아직 모르는 채로.</p>
+<p style="margin-top: 48px; font-size: 22px; line-height: 1.85">남겨진 것들은 어디로 가나.</p>
+</div>
+</div>
+</section>
+
+<nav class="pager" aria-label="이전 글과 다음 글">
+<div class="pager__in">
+<a class="pager__link" href="#Editorial"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">01</span><span class="pager__title">지나가며 작별 인사하기</span></a>
+<a class="pager__link pager__link--next" href="#Interview"><span class="pager__num">03</span><span class="pager__title">진흥로 225 - 이곳에 있는 목소리</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects" aria-current="page"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Interview" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section class="hero">
+<p class="hero-num">03</p>
+<h1 style="margin: 20px 0 24px; font-size: clamp(40px, 6.5vw, 80px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; word-break: keep-all">진흥로 225</h1>
+<p style="margin: 0 0 24px; font-size: 20px; line-height: 1.7; color: #4A4237; word-break: keep-all">이곳에 있는 목소리</p>
+<p class="hero-author">지은 · 예진 · 승연</p>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px">
+<article class="prose interview" style="max-width: 720px">
+<p class="iv-intro">진흥로 225. 한국여성정책연구원이 이전할 때 없어지는 건 건물만이 아니다. 이곳에서 지내온 사람들의 추억과, 쓸고 닦고 지키던 사람들의 목소리도 사라진다. 이곳을 기록하겠다는 마음을 먹었을 때, 가장 먼저 떠오른 것들은 사람들의 이야기다. 사람들의 흔적이 잔뜩 남아있는 이곳에는 어떤 추억과 애착이 있을까. 양성평등연구본부 김원정 선생님, 가족·저출생연구본부 남궁윤영 선생님, 경비 업무를 담당하고 계신 아그랑(가명) 선생님, 성별영향평가센터 장소정 선생님(가나다 순) 네 분과 인터뷰를 진행했다.</p>
+<p class="iv-lead">가장 먼저 연구원에서 좋아하는 공간에 대해 이야기를 나눴다. 긴장감이 풀어지는 순간이었다.</p>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--1">아그랑</strong>제일 좋아하는 코스가 여기 숲 터널인데 나중에 내가 여기를 얼마나 좋아했는지를 이제 사진으로 보여드릴게요. 여기 눈여겨보셨을까 모르겠는데 이렇게 올라가다 보면 왼편에 지금은 이제 다 꽃이 졌지만, 저기 상사화도 피고, 또 가을의 끝자락에 한 11월 되면 요 나무들이 전부 낙엽으로 떨어져요. 여기가 전부 낙엽으로 뒤덮이거든 그것도 너무 예쁘고. 겨울에 눈 내리면 이 하얀 꽃들로 눈꽃이 피면 또 너무 예쁘거든요.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--2">장소정</strong>딱 1년 전, 날씨도 너무 좋고 저 나무가 너무 예쁘잖아요. 입구에 들어올 때 여기서 일하고 싶어 하면서 왔는데 다행히 합격이 되어 가지고…. 원에서 제일 좋아하는 곳은 그 입구 들어올 때 도로인데 거기에 당시에 투쟁할 때 썼던 마크가 바닥에 쓰여 있거든요. 차 들어올 때 이렇게 게이트 있잖아요. 그 게이트 바닥에 보시면 아스팔트 도로 위에 글자가 남아 있어요. 거기 락카칠 해가지고. 얼마나 멋있나요? 사실 여정연의 복리후생 제도가 꽤나 좋은 편이거든요. 모성 보호 휴가나 청원 휴가나. 그런 것들을 다 노조가 피땀 흘려 일궈낸 성과라는 점에서. 저는 이런 역사적 흔적이 남은 공간들이 없어지는 게 제일 아까워요.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--3">김원정</strong>저도 진짜 좋아하는 공간을 생각을 해봤는데…. 저는 지금 제 연구실이 제일 좋은 것 같아요. 나만의 공간은 처음 생긴 거죠. 제 집에서든 학교에서든 어디서든 없었어요. 그래서 너무너무 좋았어요. 이래서 사람들이 박사하고 연구원 오는구나(웃음). 방 뽑던 날이 아직도 기억나요. 2인실 쓰던 박사들을 다 불러서, 먼저 입사한 사람부터 가고 싶은 방을 고르라고 했어요. 저는 거의 끝 순번이라 북향 방으로 가야 하는 순서였어요. 근데 갑자기 제 앞에 있던 박사님이 조용한 구석 자리가 좋다면서 북쪽 방을 고르는 거예요. 그래서 옳다구나 하고 남향 방을 골랐죠. 그래서 주말에도 가끔 회사를 와요. 일하는 것도 있지만 회사에 앉아 있는 것도 좋은 것 같아요. 그냥 방이 좋은 거죠.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--4">남궁윤영</strong>본관 옆 건물에 어린이집이 계속 있었던 건 아니고, 중간에 있다가 그다음에 기숙사로 바뀌었어요. 여정연은 늘 12월이 연구 보고서를 마무리하는 시즌이었어요. 10월에 찬바람이 불면 늘 바쁜 시기인데, 당시에는 11월, 12월이면 보고서를 마감해야 했거든요. 근데 사무실에 있으면 전화도 많이 오고, 다 같이 모여서 빨리 끝낼 수가 없으니까, 거의 감금되다시피 거기(기숙사) 방을 하나 잡았어요. 거기 앉아서 노트북으로 선생님들이랑 작업을 하는 거예요. 12월 23일이 생일인 친구가 있었는데, 그 친구는 늘 거기서 우리와 함께 생일을 보냈어요. 잊지 못해요. 연구진끼리 귤 까먹으면서 뜨듯한 방에서 작업하던 생각이 많이 나요. 그래서 사실 여성사 박물관을 만든다고 했을 때 '저기 우리가 합숙하던 공간인데' 하면서 되게 아쉬웠죠. 지금은 허물어져 가는 폐허 같은 공간이지만, 저에게는 정말 소중한 곳이에요.</p>
+</div>
+<p class="iv-lead">(나만의 비밀 공간이 있는지 물었을 때, 김원정 선생님만이 비밀 공간을 갖고 계셨다(?))</p>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--3">김원정</strong>위촉연구원 얘기가 나오니까 생각났는데, 2층 국제회의장 옆에 강사 대기실이 있어요. 거기 전화기도 있어요. 행사가 없으면 낮에 아무도 없잖아요. 위촉연구원 할 때 거기 낮에 가서 몰래 자고 막(웃음). 행사 없으면 아무도 안 오거든요. 어떻게 알게 됐는지는 모르겠지만, 아마 원래는 이런 이유였던 것 같아요. 2009년에 면접 조사 섭외하는 일을 했는데, 전화를 되게 많이 해야 했거든요. 근데 사람 많은 데서 전화하는 게 너무 민망한 거예요. 거기 가면 혼자 앉아서 전화를 할 수 있으니까 가기 시작했던 것 같아요. 그러니까 그곳이 저의 가장 은밀한 공간인 것 같아요.</p>
+</div>
+<p class="iv-lead">좋아하는 공간에 이어 연구원에 담긴 추억과 첫인상 이야기도 이어졌다.</p>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--1">아그랑</strong>첫인상은 그랬어요. “이런 좋은 환경 속에 있는 분들은 사람들도 좋겠구나”라는 생각. 그런 느낌이 들었죠. 그리고 이제 내가 처음 여기 근무할 때는 저쪽 옆에 생활관 주차장을 통해서 환경기술원 쪽 그쪽 문이 개방이 안 될 때였어요. 항상 모든 직원이 다 이 위로 출퇴근을 했었기 때문에 이제 나는 차량뿐만이 아니라 모든 분들이 이쪽으로 가는 게 너무 좋았어요. 그리고 사람들 지나가면 나는 저분이 누군지를 꼭 알아야 되는 게 내 저기(낙)예요. 그 사람 얼굴을 알고 이름 알고 이런 게 너무 궁금했었어가지고 꼭 물어보거든요. “저 진흥원에 누구예요”라고 답하면 “제가 다음에 머리가 나빠서 두 번 세 번 또 물어볼 수도 있어요. 기분 나빠하지 마세요”하죠. “아유 기억해 주셔서 고맙습니다.” 그러는 분들도 계시고 그러면 기분 좋지.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--3">김원정</strong>저의 첫 인연은 2009년이에요. 박사과정 할 때 한 10개월 정도 위촉연구원을 했어요. 그때 일했던 곳이 지금 식당 옆 노조 사무실이에요. 거기가 위촉연구원실이었어요. 정말 닭장처럼 책상에 컴퓨터가 쭉 놓여 있고, 한 줄에 4명씩 해서 한 30~40명 됐나 봐요. 다 각자 들어가 있는 과제가 다르고, 과책 선생님도 다 다른 사람들이 거기 모여서 일을 한 거죠. 옛날에는 그런 체계였어요. 그래서 서로 다 알지도 못했고, 지금 아는 사람들이 그때 거기 같이 있었다는 걸 나중에야 알았어요. 그때 과제 책임자 선생님들이 워낙 너무 잘해주셨어요. 일은 굉장히 많이 주셨지만 되게 자율적으로 일하게 해 주시고, 신경도 많이 써주셨어요. 그때는 연구원 밥도 정말 맛있었거든요. 밥 먹고 나면 옛날 기숙사 앞에 앉아서 사람들하고 수다도 떨고요. 그런 좋은 기억이 있었죠.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--4">남궁윤영</strong>저는 30대부터 40대 중반까지를 온전히 여정연에서 보냈어요. 특히 아이를 여기 직장 어린이집에 보냈거든요. 그래서 중간에 이사도 불광동으로 했고요. 아이를 데리러 왔다 갔다 하는 길도 저는 좋았어요. 다른 아이들은 일찍 데려가는데 저는 좀 늦게 데리러 가니까, 혼자 있으면 좀 그렇잖아요. 잔업이 남아 있으면 연구실에 데리고 와서 앉혀 놓고 조금 더 일할 때도 있었어요. 옆에 룸메이트 선생님이 계셨는데, 아이를 데리고 와도 늘 반갑게 맞아주시는 그런 문화가 또 감사했죠. 그래서 연구실은 아이랑도 함께 있었던 공간이에요. 집보다 더 많이 있었던 공간이고요. 지금의 텃밭은 사실 어린이집 아이들 텃밭이었어요. 어린이집 원장님이 텃밭 같은 게 아이들 발달에 중요하다고 하셔서 그때 만들게 된 거예요. 아이가 어릴 때 거기서 고구마 뿌리 뽑던 사진도 있어요. 그 기억이 아이한테도 남아 있고요. 곤충을 원체 좋아해서 여기서 노린재 종류를 다 알아요. “이건 쏘이면 다친다” 하면서 저한테 알려주기도 하고요. 지금도 주말에 아주 가끔씩 와서 텃밭에 물을 줘요.</p>
+</div>
+<p class="iv-lead">연구원 이전 소식은 어떻게 들었는지를 물었다. 1월 29일에 정부가 주택 공급을 발표한 후 입사한 인터뷰어들은 이전 소식을 전제로 하고 입사했기에 당시의 분위기가 어땠을 지 짐작하기 어려웠다.</p>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--1">아그랑</strong>국정연설에서 말하는 저 곳이 나 일하는 곳인데 뭐야했죠, 그렇게 몸을 숙여서 더 듣게 되고 보게 됐고. 그래서 이제 그다음 날 출근을 해서 저기 소장한테 들었냐 그러고서 이제 자기도 들었다면서 그렇게 서로 이야기를 주고받게 됐고. 우리는 참 아쉬웠던 게 뭐냐면 특히 여기가 아까도 첫인상이 참 좋았지만 일하다 보니까 정말 좋았고, 여기 오면 그래도 “안녕하세요”하고 서로 인사 주고받고 참 좋은데 그렇게 못한다는 게 참 아쉽고. 어차피 우리도 여기 이제 65세 되면 나가야 하니까 그래서 정말 내년이 내후년에 아무리 좋아도 나가야 된다 생각하고 있다가 내년이면 나가야 되는 거야. 그럼 이제 그런 정말 아쉬움 그게 너무 진하게 그랬죠.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--2">장소정</strong>청년 주택을 지으려고 이 공간을 민다까지 있는데 뭐 어디를 민다 이게 없었거든요. 그래서 그때까지는 ‘아니야’하다가, 정말 명단에 들어가 있다고 그래서 그 명단을 찾아봤는데 [한국여성정책연구원] 이렇게 들어가 있더라고요. 그래서 밀리는구나 생각이 들었죠. 좀 당황스러운 건 컸던 것 같아요. 왜 이렇게 갑자기? 싶은 느낌. 그래서 그 뒤로 원에서 시끌시끌했던 기억이 나요. 점심 먹을 때 그게 발표가 됐었는데 급식실 위에서 어떻게 되는 거냐, 온 사람들이 다 어수선해지는 그런…. 저는 어차피 계약직이어서 어찌 되든 간에 상관없다는 생각이 좀 들었었는데요. 하반기에 밀어버린다 그러니까 지금(26년) 9월달에 여기를 다 민다는 얘기처럼 들렸었거든요. 그래서 잘못했다간 내가 있는 이 시기에 밀리겠잖아? 진짜 밀리나? 처음에는 안일하게 ‘나는 어차피 계약 끝나니까~’라고 생각했다가 ‘큰일 났다! 짐을 어떻게 빼지 집은 어떻게 옮기지’ 이런 생각도 하고 만약 세종으로 간다면 왔다 갔다를 해야 되나 하는 생각들도 들고….</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--3">김원정</strong>(이전 소식 이후) 저뿐 아니라 대부분 사람들은 정말 이 공간에 대한 회고나 소중함보다, 이사를 해야 되나 말아야 되나, 어떻게 해야 되지, 다 그런 방향으로만 고민을 했던 것 같거든요. 당장 어디로 가는지도 모르겠고요. 그냥 그런 걱정이지, 뭔가 어떡하냐, 아쉽다, 이런 생각은 많이 안 한 것 같아요. 기관 이전에 대한 많은 것들로 정신이 없었던 것 같아요. 제가 40주년 기념 홈페이지를 만들 때, 이 기관을 만들고 퇴직하신 분들도 몇 분 만나 뵀어요. 그러면서 기관의 역사성에 대해 좀 감동적인 감흥이 있었는데, 이 공간이 없어지는 상황에서도 그걸 그렇게 중요하게 생각을 못했구나.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--4">남궁윤영</strong>연구원 선생님들 대부분이 인터넷에 올라온 부동산 대책 문서를 보고 알았어요. 문서로 보고 우리 원더러 나가라는 거예요. 정말 막막했죠. 무엇보다 조직원들에게 어떤 의사도 묻지 않고, “가라”는 한마디로 나가야 하는 상황이었으니까요. 당시 제가 노조 비상대책위원회에 있어서 상위노조에도 연락하고, “이건 있을 수 없다, 우리는 왜 글로 이걸 받아야 하느냐” 하면서 피켓을 들고 나가기 시작했어요. 저희는 끝까지 반대를 했고, 어떻게든 목소리를 내려고 노력했던 것 같아요. 우리가 안 가겠다는 것도 아니에요. 결정 과정에서 우리를 빼놓고 진행하는 것에 대해 계속 얘기했던 거죠.</p>
+</div>
+<p class="iv-lead">인터뷰를 나누며 인터뷰어들이 깊게 체감하지 못했던 맥락과 마주하게 되었다. 개인적인 층위에서의 기관 이전의 의미뿐 아니라 이곳이 갑자기 이전할 때의 사회적 맥락과 역사성도 깊게 얽혀있었다.</p>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--2">장소정</strong>이 자리가 다른 일을 준비하거나 도약하기에, 쉬어가기에도 되게 좋은 곳이었던 것 같거든요. 여성 연구자들을 육성하고, 잠깐 쉴 공간을 주고, 여성학 연구자나 아니면 사회학 연구자나 이런 여성 관련된 공부를 하는 사람들에게는 서로가 만날 수 있는 교류 장소로서 되게 중요했던 것 같은데 그런 허브가 없어지는 거라고 생각하니까 아쉬운 마음이 컸던 것 같아요. 왜냐하면 여성학을 전공할 수 있는 학교들은 대부분 서울에만 남고 지역이 다 거의 전멸 상태에 이르렀으니까 이 사람들이 모일 수 있는 공간이 사실상 서울밖에 없잖아요. 더 이상 이 공간에서도 모일 수 없다는 게 아이러니하긴 하더라고요. 여기가 지방으로 내려가면 그간의 약간 징검다리 같은 역할을 해줬던 곳은 어디 갈 수 있을까 같은 생각이 들었어요. 신진 연구자들이 다시 모일 수 있는 공간을 만드는 게 쉽지가 않은 것이 좀 우려스러운 지점인 것 같아요. 물론 일부 다른 기관들이 그런 역할을 할 수는 있겠지만 물리적으로 모여서 뭔가 교류할 수 있는 곳이 되게 중요한 것 같은데, 다른 연구원 선생님도 그렇고 박사 선생님도 그렇고 다들 여기에서 위촉을 한두 번씩은 꼭 하신 분들이 엄청 많단 말이에요. 그래서 후학 양성과 학문 후속세대를 위해서라도 적어도 허브 하나는 필요하지 않나라는 생각도 드는 것 같고요.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--4">남궁윤영</strong>저희 기관은 굉장히 역사성이 있고 상징성이 있는 건물이죠. 그런데 여기에 아파트를 짓는다고 하면 더 화가 나요. 우리의 역사성의 의미는 사라지고 정치의 산물로 남는 거잖아요. 우리가 어릴 때 뛰어놀던 곳들도 지금은 다 아파트가 되어 있잖아요. 어릴 때 다니던 학교도, 살던 집도 다 아파트가 돼서 추억이 사라져 가는 세대인데, 제가 17년 가까이 다닌 연구원도 아파트가 되어 버린다고 하니까 너무 속이 상하더라고요. 유럽에서는 집이나 청사 같은 걸 100년, 200년씩 자연 경관과 함께 보존하잖아요. 그런 걸 보면 너무 안타깝고 화가 나요.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--2">장소정</strong>공간이 갖고 있는 역사를 보는 거 너무 재미있어 하거든요. 민주화 역사 기념관처럼 대공분실 사건 공간 재현한 박물관이라든가 사실 한국 사회에서 이 서울이라는 공간 자체가 갖고 있는 유동적이고 그런 게 크니까요. 저는 홍은동부터 불광동까지 공간을 되게 좋아하거든요. 여기는 토막촌이랑 묘지 있던 동네잖아요. 특히 홍제동 넘어가는 길목으로는 서대문형무소에서 처형된 시신들 화장하던 곳이고, 그 옆의 무악동은 옥바라지하던 사람들이 모이고. 오갈 데 없는 사람들이 서울에 모여서 판자촌 만들어 살던 곳을 싹 밀어버리고, 우리가 서 있는 공간이 만들어진 거잖아요. 그런 공간의 맥락에서 전 기억되는 건 되게 늘 중요한 것 같은데 그런 공간들이 다 역사적으로 단절된 상태로 새로 개발되는 것 같아서 그거에 대한 아쉬움이 큰 것 같아요. 이젠 과거를 보존할 때 되지 않았나? 그 정도의 예산과 그 정도의 GDP 올라온 것 같은데 왜 이렇게 싹 다 미는 방식으로 결정을 하는가 싶죠.</p>
+</div>
+<div class="iv-a">
+<p><strong class="iv-name iv-name--4">남궁윤영</strong>정부에서는 지역 균형 발전이라는 대의를 말하면서 너희들은 내려가라고 했어요. 옆 기관만 해도 500인 기업이에요. 행정연, 양평원까지 하면 700~800명은 넘을 텐데, 아파트 1,000세대 만든다고 했나요? 그걸 위해서 이 사람들의 가족이 찢어져야 하고, 가족은 결국 해체될 수밖에 없어요. 또 많은 여성분들은 경력 단절의 위험에 처할 수 있고요. 우리 기관뿐 아니라 다른 기관에서도 여성의 경력 단절이 많이 일어날 거예요. 이미 발표가 나고 서너 분이 기관을 옮기셨고, 앞으로 더 나오겠죠.</p>
+<p>기관이 이전한다고 해서 같이 이전할 수가 없잖아요. 배우자도 있고 아이도 있고, 부모님을 돌보는 분들도 저희 기관에 정말 많거든요. 그분들은 이미 여기에 의료 인프라를 갖춰 놨는데, 거기 가면 또 새로 다 세팅을 해야 하니까요. 굉장히 힘든 일이어서 퇴사를 많이 생각하실 것 같아요. 실제로 경력 단절은 그렇게 일어나요. 출퇴근하면서 심적으로, 육체적으로 너무 힘드셔서 결국 모든 걸 놓게 되는 거예요. 그래서 2년 차쯤에 굉장히 많이들 그만두신다고 하더라고요.</p>
+<p>다들 “어떻게 할 거야?” 이런 얘기를 많이 해요. 실제로 퇴사하시겠다는 분도 계시고요. 저 같은 경우엔 기숙사 방 하나, 소파 하나만 있으면 되니까 어떻게든 버티다가 주말에 올라오는 방법을 생각해요. 상황은 다 다르지만, 이전하라고 해서 이전할 수 있는 여력을 갖춘 분은 없거든요. 저도 집을 옮기기가 굉장히 힘든 여건이고요. 결국에는 가족 해체예요. 어떤 정책과도 양립되지 않습니다. 일·가정 양립, 저출산 정책… 이런 것은 대의가 아니었나요?</p>
+</div>
+<hr class="iv-break">
+<p>인터뷰를 하며 연구원에 담긴 추억과 생각들, 좋아하는 장소와 의미들을 물었다. 정문 앞 나무터널이 사라지는게 아쉽다는 이야기를 여러 번 나눴다. 계절을 하루하루 알려주는 나무들. 나뭇잎의 색깔과 주변의 식물들로 계절을 감각한다는 것은 흔한 일이 아니다. 그 짧은 순간 계절을 느끼며 그곳에 하루하루가 쌓여간다. 가을이 되며 정문으로 나가는 길에는 홍시가 열렸다. 툭하고 떨어진 홍시를 보며, 홍시가 떨어지지 않는 이 곳을 상상해본다. 나무터널이 유독 짧게 느껴졌다. 아직 본 적 없는 겨울의 나무 터널은 눈이 소복하게 쌓여 아름답다고 한다. 2026년 11월, 아직도 여정연이 언제 어디로 이전하는지 정해진 바가 없다. 이번 겨울의 나무 터널이 마지막일지, 다음이 마지막일지 아무도 알지 못한다. 마지막을 모르고 올려다봐야 하는 풍경이 하루하루 더 깊게 아쉽다.</p>
+<p>여성정책연구원은 단순한 일터가 아니라 각자의 삶과 추억이, 앞으로를 기대하는 마음이 담겨있는 공간이고 역사적 의미가 켜켜히 쌓인 곳이다. 떠나더라도 언제 어떻게 떠날지는 살고 있던 사람들의 면면을 살펴보고 이곳의 의미를 되짚어가며 결정해야 할 일이다. 터널은 통로이기도 하지만, 문과 문이 연결된 형태이기도 하다. 그렇다면 여정연 정문에서 건물까지의 나무터널이 사라지기 전에 손수 문을 여닫을 필요가 있다. 가지고 갈 추억들을 가지고 나가고, 두고 갈 것들은 두고 가야할 테다. 떠나란 말을 뒤집을 권력은 없더라도 무엇이 잘못 되었는지는 말할 수 있고, 소중한 것들은 기억할 수 있다. 그것은 결정을 뒤엎는 세속적 힘은 아니겠으나 결코 작지 않을 것이다.</p>
+</article>
+</section>
+
+<nav class="pager" aria-label="이전 글과 다음 글">
+<div class="pager__in">
+<a class="pager__link" href="#Objects"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">02</span><span class="pager__title">남겨진 것들은 어디로 가나</span></a>
+<a class="pager__link pager__link--next" href="#Vanishing"><span class="pager__num">04</span><span class="pager__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview" aria-current="page"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Vanishing" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section class="hero">
+<p class="hero-num">04</p>
+<h1 style="margin: 20px 0 20px; font-size: clamp(38px, 6vw, 72px); line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; word-break: keep-all">사라지는 자리,<br>40년 불광동 여정연을 보내며</h1>
+<p style="margin: 0 0 24px; font-size: 20px; line-height: 1.7; color: #4A4237; word-break: keep-all">여성혐오와 공간의 소멸, 공공주택 공급과 공공기관 이전을 생각하며</p>
+<p class="hero-author">승연</p>
+</section>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<article class="prose" style="flex: 1 1 560px; min-width: 0; max-width: 880px">
+
+<figure style="margin: 0 0 64px">
+<img class="photo" src="images/04_vanishing/ceremony_1987.jpg" style="width: 75%" alt="1987년 한국여성개발원 청사 준공식 장면">
+<figcaption>▶ 한국여성개발원 독립 청사(서울 불광동 소재) 준공식(87.11) (<a href="https://www.kwdi.re.kr/40th/">KWDI 40주년 기념 웹사이트</a>)</figcaption>
+</figure>
+
+<p>‘여성’이라는 이름을 건 것들은 끊임없이 자신이 설 자리와 그 이유를 찾아 ‘대중’을 설득해야 한다. 여성이 살아남으려면 완벽해야 했던 것처럼, 여성 관련 기관이 한국 사회에서 계속 존재하려면 여성혐오의 논리를 이겨 낼 근거를 매번 새로 증명해야 한다. 존재 자체가 자명한 다른 기관들과 달리, 이곳은 존재의 이유를 증명하는 일부터 다시 시작해야 한다.</p>
+<p>정부가 「도심 주택공급 확대 및 신속화 추진 방향」(2026. 1. 29.)에 따라 도심의 공공부지와 노후 청사를 활용한 공공주택 공급을 추진하면서, 한국여성정책연구원을 포함한 불광동 소재 연구기관 4곳은 조속히 이전하라는 통보를 받았다. 정부는 이 주택을 청년과 신혼부부 등에게 중점적으로 공급해 “청년들이 미래를 꿈꾸고 가정을 꾸릴 수 있는 튼튼한 안식처”로 만들겠다고 밝혔다.</p>
+<p>그런데 청년 여성, 신혼인 여성을 포함한 여성들은 이 사회에서 미래를 꿈꾸고, 튼튼한 안식처를 갖고, 가정을 꾸릴 수 있을까. 여성의 일자리와 경력을, 여성을 위한 연구를 흔들면서 짓는 ‘청년과 신혼부부를 위한 안식처’라는 말은 그 자체로 공허하게 들린다.</p>
+<p style="margin-bottom: 72px">직장인 익명 커뮤니티 블라인드의 한국여성정책연구원 게시판, 인기 글 세 번째 자리에는 “여가부랑 한국여성정책연구원은 왜 서울에 있는 거지?”라는 글이 올라 있다. 그 글에서 가장 많은 공감을 받은 댓글은 ‘왜 있는 거지로 질문을 바꿔야 할듯’이다. 로그인조차 하지 않고 몇 번만 검색해 봐도 비슷한 말들이 줄줄이 따라 나온다. 여성 관련 공공기관을 이참에 ‘정리’하자는 말, 다른 공기업은 다 내려가는데 여기는 언제 내려가느냐는 재촉, 연구 결과가 ‘페미’라는 낙인, 그런 연구원이 필요하기는 하냐는 조롱. 이전을 앞둔 공공기관이 여럿인데도 이런 말들은 유독 여가부와 여정연을 향한다. ‘여가부 폐지’를 외치던 목소리가 ‘여가부 세종 이전 제외’ 논란으로, 다시 ‘여정연은 언제 내려가냐’는 재촉으로 옮겨 붙었을 뿐이다. 이 말들은 이전에 대해 묻는 모양을 하고 있지만, 실은 이전에 관심이 없다. 질문의 형식을 빌린 여성혐오다. 여정연이 서울에 남아야만 한다는 말이 아니다. 여정연 역시 다른 공공기관들과 마찬가지로, 국가 정책에 따라 이전의 시기와 장소가 정해져 가는 과정 한가운데에 있다.</p>
+
+<h2 class="sec-title">지워지는 이름, 짓지 못한 여성사박물관</h2>
+<p>작년, 나는 짧은 기간이지만 여가부에서 일했다. 그 짧은 시간에도 많은 일이 있었다. 대통령이 바뀌었고, 부처의 이름이 바뀌었고, 장관 후보자가 돌연 자진 사퇴했으며, 오래 비어 있던 장관 자리에 새 장관이 취임했다. 일명 ‘역차별 담당 부서’가 신설되며 조직도 대대적으로 개편되었다.</p>
+<p>이름과 조직이 바뀌는 과정을 곁에서 지켜보며 느낀 것은, ‘여성’이라는 이름이 자꾸만 지워지고 있다는 사실이었다. 여성만을 위한 것이 아니라 모두의 성평등을 위한 것이라는 설명. 그렇다고 ‘양성평등’이라는 말까지는 쓰지 않겠다는, 기계적 중립에 가까운 타협안 같은 인상. ‘여성’이 있던 자리는 부서명이든 사업명이든 모두 ‘성평등’이라는 단어로 바뀌었다.</p>
+<p>여가부에 있는 동안 국립여성사박물관 개관과 관련한 업무에도 참여했다. 이 박물관이 걸어온 길은 생각보다 길다.</p>
+<p>2012년 여성사박물관 건립추진협의회가 발족했고, 건립의 법적 근거도 마련되었다. 그러나 예산을 확보하지 못해 오랫동안 표류했다. 2020년에야 부지가 정해졌다. 다름 아닌 여정연 안, 연구원의 옛 기숙사 자리였다. 주관 부처인 여가부는 설계 공모전을 열어 당선작을 뽑았고, 기본설계까지 마쳤다. 여성사박물관 개관을 내다보며 자료 기증을 받기 시작한 지 어느덧 4년이 되었고, 그 사이 세미나와 포럼, 학술대회, 심포지엄도 여러 차례 열렸다. 2024년으로 잡혀 있던 개관은 늦어지긴 했어도 조금씩 가까워지는 듯했다.</p>
+<p>국회예산정책처의 2025회계연도 결산 분석보고서에는 여성사박물관에 대한 한 줄의 설명만이 남았다. 건축심의와 설계 적정성 검토를 마치고 다음 단계를 준비하던 중, 공공주택 건설사업 추진 결정으로 <span style="color: #8E3F2A; font-weight: 700">‘사업 중단’</span>.</p>
+<p>여가부를 그만둔 직후 들려온 소식이 바로 공공주택 공급과 여정연 이전이었다. 함께 지켜보고 참여했던, 착공을 눈앞에 두었던 사업이 이대로 무산되는 것은 아닐까. 그런 생각을 안은 채 나는 곧 사라질 이 40여 년 된 연구원에 입사했다. 그리고 그 걱정대로, 여정연 이전과 함께 불광동에 들어서기로 했던 여성사박물관 사업은 끝내 무산되었다.</p>
+<p>이후 부처는 인천, 경기, 세종 등지에서 대체 부지를 물색했고, 세종 행정중심복합도시 안의 문화시설 부지가 후보지로 떠올랐다. 그리고 2026년 10월, 국립여성사박물관은 세종에 짓는 것으로 최종 결정되었다. 개관 목표는 2031년. 열 해 넘게 걸어온 길 끝에서, 다시 출발선으로.</p>
+<p style="margin-bottom: 72px">1987년부터 서울 은평구 불광동에 자리해 온 한국여성정책연구원. 이제 그 이름 앞에는 ‘옛’이라는 글자가 붙게 될 것이다.</p>
+
+<h2 class="sec-title">뉴스로 전해 들은 통보</h2>
+<figure style="margin: 0 0 32px">
+<img class="photo" src="images/04_vanishing/briefing.jpg" alt="도심 주택공급 대책 중 서울 은평구 일원 연구기관 4곳 이전 내용" style="max-width: 560px; margin: 0 auto">
+<figcaption style="text-align: center">▶ 대한민국 정책브리핑(2026)</figcaption>
+</figure>
+<p>1월 29일, 정부의 도심 주택공급 대책 발표와 함께 연구원 이전 소식이 뉴스로 먼저 전해졌다. 이에 따르면 연구원은 2027년 상반기까지 지금의 자리를 비워야 하는데, 2차 공공기관 지방 이전까지 앞두고 있다. 연구원 노조의 표현을 빌리면 ‘이중 이전’이다.</p>
+<blockquote style="margin: 40px 0; padding: 32px; background: #2F5E54; color: #FAF6EE">
+<p style="color: #FAF6EE; font-size: 16px; line-height: 1.85">“저희 한국여성정책연구원은 43년간 여성의 권익 보호와 일·가정 양립, 돌봄 정책을 연구해 온 기관입니다. 그런데 정작 이 기관의 구성원들이 자신의 일과 가정 중 하나를 포기해야 하는 상황에 내몰리고 있습니다. 일·가정 양립을 연구하는 사람들의 삶이 양립 불가능해지는 이 모순을 정부는 직시해야 합니다. 공공기관 지방 이전은 단순한 건물의 이동이 아닙니다. 한 사람의 일자리가 옮겨지면 가족 전체의 삶이 흔들립니다. 자녀의 학교, 배우자의 직장, 노부모의 병원, 그리고 이웃과의 관계가 모두 끊어지는 일입니다. 그리고 이 부담은 한국 사회의 현실상 여전히 여성에게 집중됩니다.”</p>
+<footer style="font-family: 'IBM Plex Sans KR', sans-serif; font-size: 13px; color: #E8E0D0">— 동제연·남궁윤영(2026), 공공운수노조 한국여성정책연구원지부 비대위원</footer>
+</blockquote>
+<p>구성원 다수가 여성이자 어머니이자 딸인 이곳에서, 이전 반대의 목소리는 여성 노동자의 자리에서 나온다. 노조의 조합원 인식조사에서 가장 큰 우려로 꼽힌 것도 가족 분리와 그에 따른 경력 단절, 돌봄 공백이었다. 구성원의 39.2%가 학령기 자녀를 둔 맞벌이 가정인데, 배우자 대부분이 수도권에 직장을 두고 있어 가족이 함께 옮겨 가기는 현실적으로 어렵다. 노부모를 모시며 생계를 책임지는 직원도 20.3%다. 함께 살지는 않아도 가까이에서 병원 예약과 진료 동행, 응급 상황까지 도맡아 온 이들에게 이전은 의료·요양·정서적 지원망이 한꺼번에 끊기는 일이다. 퇴사 말고는 답이 없다는 말까지 나온다. 돌봄의 몫이 여성에게 돌아가기 쉬운 한국 사회에서, 지방 이전은 결국 여성에게 일과 가정 중 하나를 고르라는 강요가 된다. 이는 여정연이 수년간 연구하고 정부가 추진해 온 여성 경제활동 확대, 저출생 대응, 일·가정 양립 정책과 정면으로 어긋나는 모순이다.</p>
+<p>몇십 년을 이곳에서 일해 온 사람도 수두룩하다. 여성 정책을 다루는 국책 연구기관은 국내에 이곳 하나뿐이니, 옮겨 갈 다른 곳도 없다. 그렇게 오래 몸담은 일터를 조속히 비우라는 결정을, 그것도 뉴스로 전해 들었을 때의 심정을 나는 감히 짐작하기 어렵다. 20년, 30년을 출근해 온 건물은 곧 철거되고, 그 자리에는 다른 누군가의 아파트가 들어선다. 수십 년 치 보고서와 자료를 상자에 담아, 일해 온 자리를 제 손으로 비워 내야 한다. 그 공간이 ‘누군가의 안식처’가 된다는 설명 앞에서, 떠나는 사람들은 아프다는 말조차 쉽게 꺼내지 못한다.</p>
+<p>그러나 바깥의 말들은 이런 이야기에 관심이 없다. 기관이, 부처가 서울을 떠나거나 끝내 사라진다면, ‘언제 내려가냐’며 재촉하고 폐지를 외치던 이들에게는 무엇이 남을까. 혐오가 지나간 자리에는 아무런 이득도, 명분도 남지 않는다.</p>
+<p style="margin-bottom: 72px">우리가 물어야 할 것은 ‘여성 기관은 왜 아직 서울에 있나’가 아니다. 국가는 왜 공공기관을 옮기려 하는가. 그 이전은 정말로 수도권 집중을 덜어 내는가. 그리고 그 결정은 사람과 기관에 어떤 부작용을 남기는가.</p>
+
+<h2 class="sec-title">먼저 사라진 자리, 서울혁신파크</h2>
+<p>여정연과 담 하나를 사이에 두고, 먼저 사라진 자리가 있다. 서울혁신파크다.</p>
+<p>이 부지에는 1960년대부터 2010년대까지 옛 국립보건원과 질병관리본부, 식품의약품안전처 같은 보건 분야 국책기관들이 모여 있었다. 1차 공공기관 지방 이전으로 이 기관들이 충북 오송으로 옮겨 가면서 땅이 비었다. 2015년 서울시는 그 빈자리를 허물지 않고, 옛 건물들을 고쳐 시민사회와 청년, 사회적경제 단체들이 모여 일하는 ‘서울혁신파크’로 만들었다. 한 번의 이전이 남긴 빈자리에 다른 삶이 들어선 것이다.</p>
+<p>2022년 시장이 바뀌면서 방향은 완전히 달라졌다. 그해 12월 서울시는 이 부지에 60층 랜드마크와 대형 복합쇼핑몰, 공공주택 800세대, 서울시립대 캠퍼스를 넣는 ‘직·주·락 융복합도시’ 구상을 발표했다. 지금은 ‘서울창조타운’이라 불리는 계획이다. 구상안이 확정되지도 않은 2023년 10월 말, 서울시는 대부분의 입주단체와 계약을 끝내고 운영을 멈췄다. 장애인 치과, 어르신 초등학력 인정 교육처럼 취약계층을 위한 단체들부터 먼저 나가야 했다. 혁신파크는 그해 12월 31일 공식 폐지되었고, 마지막까지 남아 있던 카페마저 2024년 9월 문을 닫았다. 녹지와 공공성이 훼손된다는 일부 주민들의 반대에도 서울시는 지역 간 발전 격차 해소를 이유로 개발을 밀고 나갔다. 2027년 착공을 목표로 4,545억 원 규모의 매각 공고가 났지만, 부지는 아직 새 주인을 찾지 못했다.</p>
+<p>여정연 선생님들도 이곳의 비건 카페와 광장, 책이 놓인 마당을 자주 찾곤 했다. 모든 단체를 내보낸 뒤 텅 빈 그 마당에, 서울시는 자꾸만 새 꽃을 가져다 심는다. 그걸 보며 한 선생님이 말했다. 그게 예쁠 수가 있겠느냐고.</p>
+<p>건물을 허물고 새로 짓는 일은 정말 피할 수 없는 것일까. 한 건물을 허무는 데에는 이미 그 건물을 짓는 데 들어간 자원과 에너지가 함께 버려진다. 그리고 그보다 더 셈하기 어려운 것, 그 공간에 쌓인 관계와 기억도 함께 무너진다. 그래서 세계 곳곳에서는 덜 허물고 고쳐 쓰는 건축, 오래된 건물의 쓰임을 바꾸어 다시 살리는 방식을 고민하고 있다. 아이러니하게도 혁신파크가 바로 그런 곳이었다. 옛 국책기관 자리를 의미를 이어받아 다시 쓴 자리. 그 자리가 지워졌고, 이제 그 바로 옆에서 또 하나의 오래된 자리가 지워지려 한다.</p>
+<figure style="margin: 40px 0 72px">
+<div class="photo-row">
+<img class="photo" src="images/04_vanishing/innovation_park.jpg" alt="비어 있는 옛 서울혁신파크 부지 전경">
+<img class="photo" src="images/04_vanishing/gongnonjang.jpg" alt="벽에 붙어 있는 ‘N개의 공론장-약속문’ 게시물">
+</div>
+<figcaption>▶ 혁신파크 부지, 한겨레(2025.06). 극장동·예술동·재생동이 있었다. 재개발(공공재개발→매각)을 위해 2023년 10월 입주 기업·단체들이 퇴거해 여전히 비어 있고, 높은 철제 울타리를 둘러쳐 사람의 접근을 막아놓았다.</figcaption>
+<figcaption>▶ 혁신파크 미래청 1층, 청년허브에 아직 붙어있는 N개의 공론장-약속문(2026.09) ⓒ승연</figcaption>
+</figure>
+
+<h2 class="sec-title">텃밭 하나가 사라지는 일</h2>
+<p>결정은 쉽다. 그러나 떠나야 하는 사람들, 일궈 온 것을 뒤엎어야 하는 사람들, 처음부터 다시 시작해야 하는 사람들에게 그 결정은 결코 가볍지 않다. 혁신파크의 입주단체들이 그랬고, 여정연의 구성원들이 그렇고, 열 해 넘게 준비해 온 박물관이 그렇다. 충분한 설명도, 준비할 시간도, 논의와 고려도 없이 갑작스럽게 집행되는 이전은 사람들의 삶과 관계, 일터의 기억을 한꺼번에 끊어 내는 폭력이 된다. 누군가에게 개발과 이전은 새로운 출발이지만, 다른 누군가에게는 오래 쌓아 온 삶을 강제로 해체하는 일이다. 그리고 그 결정이 지나간 자리에는 쉽게 셈해지지 않는 것들이 남는다. 그 가운데에는 아주 작은 것도 있다.</p>
+<p>덧붙여 남기고 싶은 이야기가 있다. 국립여성사박물관이 들어설 예정이던 부지에는 옛 한국여성개발원의 기숙사 건물이 아직 남아 있다. 한때 연구원 어린이집으로도 쓰였던 이 건물은 지금 산자락 바로 앞에 폐건물로 서 있다. 건물 앞에는 어린이집 아이들이 가꾸던 작은 텃밭이 있는데, 지금은 연구원 선생님 대여섯 분이 모임을 꾸려 돌보고 있다. 텃밭모임 선생님들은 요일을 나누어 물을 주고, 일 년 내내 이 땅과 작물을 아끼는 마음으로 가꾸신다. 곁에서 지켜보기만 해도, 그 일이 이곳에서 일하는 이들에게 얼마나 큰 위안이 되어 왔는지 느껴진다.</p>
+<figure style="margin: 40px 0">
+<div class="photo-row" style="width: 60%; gap: 16px">
+<img class="photo" src="images/04_vanishing/garden.jpg" style="flex-basis: 200px" alt="기숙사 건물 앞 텃밭">
+<img class="photo" src="images/04_vanishing/tomato.jpg" style="flex-basis: 200px" alt="선생님이 따 주신 방울토마토 두 알">
+</div>
+<figcaption>▶ 기숙사 건물 앞 텃밭과 선생님께서 따주신 잘 익은 방울토마토 두 알(2026.07) ⓒ승연</figcaption>
+</figure>
+<p>아이들이 떠난 뒤에도 작은 땅은 누군가의 손길로 이어져 왔다. 이제는 그것마저 내어주어야 한다. 이 텃밭도 이전과 함께 영영 사라질 것이다. 북한산 끝자락, 오래된 땅의 작은 텃밭이 주던 위로는 새 공간에서 쉽게 대체되지 않을 것이다.</p>
+<p style="margin: 48px 0 72px; font-size: 21px; line-height: 1.85">43년의 시간과, 그 시간이 쌓아 온 것들과, 늘 큰 선물을 주던 작은 텃밭 하나를 함께 떠나보내며, 이 글을 남긴다.</p>
+
+<details class="refs" style="padding-top: 20px; border-top: 1px solid #B9AE98; font-family: 'IBM Plex Sans KR', sans-serif">
+<summary style="font-size: 15px; font-weight: 600; color: #5E5648; cursor: pointer">참고자료 (10)</summary>
+<ul style="margin: 16px 0 0; padding: 0 0 0 18px; font-size: 14px; line-height: 1.8; color: #4A4237; word-break: keep-all">
+<li style="margin-bottom: 10px"><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156742030">대한민국 정책브리핑, 「도심 주택공급 확대 및 신속화 추진 방향」(2026.1.29).</a></li>
+<li style="margin-bottom: 10px"><a href="https://kptu.net/board/detail.aspx?mid=BCB52DDC&amp;idx=55391&amp;bid=KPTU_NEW01">공공운수노조, [인터뷰] 졸속적·일방적 공공기관 2차 지방이전 반대 대표자 릴레이 인터뷰 – 한국여성정책연구원지부 동제연·남궁윤영 비대위원.</a></li>
+<li style="margin-bottom: 10px"><a href="http://m.ppip.or.kr/board_cJmM15/7794">사회공공연구원 이슈페이퍼, 「2차 공공기관 지방이전 대상기관 노동자 인식조사 결과」(이재훈·허유경, 2026.3).</a></li>
+<li style="margin-bottom: 10px"><a href="https://worknworld.kctu.org/news/articleView.html?idxno=508888">노동과세계, 「‘정부 정책 부정적’ 75%… 공공운수노조, 2차 공공기관 지방이전 대상기관 노동자 인식조사 결과 발표」(2026.3.11).</a></li>
+<li style="margin-bottom: 10px">국회예산정책처, 「2025회계연도 결산 분석보고서」(보건복지위원회·성평등가족위원회 소관)</li>
+<li style="margin-bottom: 10px"><a href="https://go.seoul.co.kr/news/prnewsView.php?id=452326">서울신문(자료 제공: 정책브리핑), 「성평등가족부·행복청·세종시 협력해 국립여성사박물관 2031년 세종에 개관」(2026.10).</a></li>
+<li style="margin-bottom: 10px"><a href="https://www.bizhankook.com/bk/article/26100">비즈한국, 「[현장] 착공 2년 앞두고 입주기업 내보내는 서울시 vs 반대 나선 직원·시민들」(강은경, 2023.8.11).</a></li>
+<li style="margin-bottom: 10px"><a href="https://www.khan.co.kr/article/202405302111005">경향신문, 「개발에 밀려…갈 곳 잃은 ‘서울혁신파크’ 약자들」(2024.5.30).</a></li>
+<li style="margin-bottom: 10px"><a href="https://v.daum.net/v/20250220075429007">경향신문, 「주민·시민단체 반대에도···‘서울혁신파크 부지’ 결국 민간에 판다」(류인하, 2025.2.20).</a></li>
+<li><a href="https://h21.hani.co.kr/arti/economy/economy_general/57578.html">한겨레21, 「60층 랜드마크 세운다면서… 사회적기업 내몰고 빈땅 놀리는 오세훈 시정」(김양진, 2025.6.27).</a></li>
+</ul>
+</details>
+
+</article>
+</div>
+
+<nav class="pager" aria-label="이전 글과 다음 글">
+<div class="pager__in">
+<a class="pager__link" href="#Interview"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">03</span><span class="pager__title">진흥로 225 - 이곳에 있는 목소리</span></a>
+<a class="pager__link pager__link--next" href="#Vacant"><span class="pager__num">05</span><span class="pager__title">지워버린 공간과 기억의 방향성</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing" aria-current="page"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Vacant" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section class="hero">
+<p class="hero-num">05</p>
+<h1 style="margin: 20px 0 24px; font-size: clamp(40px, 6.5vw, 80px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; word-break: keep-all">지워버린 공간과<br>기억의 방향성</h1>
+<p class="hero-author">은결</p>
+</section>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<article class="prose" style="flex: 1 1 560px; min-width: 0; max-width: 720px">
+<p style="font-size: 22px; line-height: 1.85; font-weight: 700; color: var(--green)">새로운 것은 언제나 백지의 상태에서 출발해야만 할까?</p>
+<p>한국 사회는 해방 이후 집약적인 산업화와 발전을 경험하였다. 이는 기존의 삶의 양식을 이루던 터전을 반영한 변화라기보다는 빈 공터 위에서 새로운 도시, 건물, 도로를 창조해내는 것에 가까웠다. 누군가는 제1세계 국가들의 역사가 남겨진 도시를 제3세계의 계획된 도시와 비교하고는 하며, 제3세계 국가의 도시는 기존 환경을 존중하지 않는 성장중심적 공간이라는 평가를 남기기도 한다. 그러나 이러한 의견은 식민주의의 피해자였던 국가들 혹은 산업혁명의 맥락에 편입되지 않았던 국가들의 맥락을 존중하지 않았다는 반론을 마주하기도 한다. 60년대 이후 한국의 ‘창조된 도시’ 또한 근대국가의 틀을 갖추고 현대국가로 나아가기 위한 과정이었음을 생각한다면, 이전의 삶의 양태가 사라진 현재의 서울을 보고 단순히 무분별한 계획이라 비난하기도 어려운 측면이 있다. 이 맥락에서 출발하는 백지에서의 새로움이란, 보편적인 ‘더 나은’ 삶을 기획하기 위한 도구일 것이라고 생각한다.</p>
+<p>그러나 나는 이러한 도시의 발전이 지금에 이르러서는 필요에 의한 변화를 초과해 이루어지고 있다는 느낌을 받았다. 아마 이 단상의 이유는 내가 김포공항 옆에 위치한 마곡이라는 지역에서 대부분의 유년기와 청소년기를 보냈기 때문일 터다. 마곡은 지하철 역사는 존재하지만 실제로 열차가 정차하지는 않던 곳이었고, 겨울에는 논을 얼려 비닐하우스 하나에 간이 스케이트장을 개장하던 곳이었다. 누르스름한 볏짚들이 논 가장자리를 채울 시기에 초등학생이었던 우리들은 텅 빈 논 한가운데 검은 천막이 들어서기를 기다렸다. 날이 많이 추워지면 스케이트장은 어김없이 개장했고, 우리는 바로 달려가 비닐하우스에 들어찬 낡은 대여용 스케이트화를 이것 저것 골라가며 신었다. 그리고 꽁꽁 언 논으로 향했다. 그러다 2015년 즈음부터 논 스케이트장은 종적을 감췄다. 마곡 개발이 시작되었기 때문이다. 세상 물정을 잘 모르던 학생인 나도 이제 이 논밭에는 구청이 옮겨올 예정이며, 공공주택, 공원, 식물원 등 여러 공공시설과 쇼핑몰이 들어올 것이라는 소식을 손쉽게 접할 수 있었다. 마곡 바로 옆의 지역이었던 발산에는 매일같이 ‘재개발’, ‘신축’, ‘분양’이라는 단어들이 적힌 전단지들이 바닥에 즐비하게 떨어져 있었다.</p>
+<p>이를 경험한 이후부터 ‘재再’와 ‘신新’이라는 단어가 신문 기사를 읽을 때마다 머릿속에 고정된 듯 떨어지지 않았다. 재구성, 재건축, 재개발, 신축 등과 같은 단어를 보고 연상되는 이미지는 언제나 존재하던 걸 무너뜨리는 파괴의 형상, 그 후 생겨나는 세련되고 깨끗한 조형물이었다. 여성정책연구원에 입사한 후에는, 여성정책연구원을 포함한 불광동에 위치한 공공기관들이 지역 균형발전을 도모하고 수도권 포화 상태를 해결하기 위해 다른 지역으로 이전할 것이며 그 자리에는 공공주택이 설립될 예정이라는 계획을 접했다. 그 때부터 나는 논밭과 여성정책연구원 본원을, 마곡에 들어선 오피스텔 및 상가들과 이곳에 들어올 신축 공공주택을 대치했다. 이 글에서 서울이 가지는 독재적인 위치에 대한 문제의식과 균형발전의 필요성, 그리고 주거권 확보를 위한 공공주택의 필요성을 부정하고 싶지는 않다. 다만, 현 상황에서도 백지에서부터의 새로움이 우리가 삶을 영위하기 위한 필수적 도구로 기능할 수 있을지에 대한 질문을 던지고 싶었다. 단순히 제1세계의 국가의 ‘역사적’ 도시를 경외하고, 근대에 개발된 도시들의 ‘무분별한 개발’에 반대하는 것은 아니다. 다만 한국, 특히 서울이 이제는 도시의 개발만을 우선하지 않아도 되는 환경을 구축했다는 생각을 기반으로 다음과 같이 물어보는 것이다. 서울의 신축과 재개발은 언제까지 유의할 것인가.</p>
+<p>제 기능을 하지 못하는 낙후된 공간은 지워진다. 대신 그 자리는 정돈되고 쓸모있으며 세련된 신축으로 채워진다. 자본과 시장은 매끄럽고 아름다우며 용도에 정합하는 쓸모있는 공간을 위해 난잡하며 지저분하고 모순된 잉여 공간을 허락하지 않는다. 자본의 논리에 부합하지 않았던 마곡의 논밭이 그렇게 지워진 것이며, 시장과 공공성의 요구가 우세했기에 여성정책연구원의 건물이 앞으로 지워질 것이다. 나는 개발이라는 과정에서 개인이 대체로 생략된다는 사실을 짚고 싶다. 서울 땅이 가지는 가치와 건설사의 이해관계 같은 층위가 아닌, 그 공간에서 직접 발을 딛고 살아가던 개인들의 삶은 개발 과정에서 언제나 누락된다. 즉 여성정책연구원에 출근하던 다양한 형태와 직위의 노동자들, 식물, 그리고 동물들의 삶이 지워지는 것이다. 노동자들은 일터의 이전으로 인해 삶의 계획에 큰 변동을 겪을 것이다. 누군가는 계약이 해지될 수도 있고, 누군가는 더 이상 일을 이어가기 어려울 수도 있다. 부지에서 큰 피해 없이 지속적으로 자라 단단하게 뿌리를 내리고 풍성함을 자랑하던 단풍나무, 라일락, 개나리들도 사라질 것이다. 이곳에서 식사를 하고 종종 영역탐색을 하던 고양이들도 더 이상 머무를 수 없을 것이다.</p>
+<p>지워진 공간에서 새롭게 올라간 건물을 매개로 이전의 기억과 이야기를 포착하기는 어려울 것이다. 그렇기에 나는 여성정책연구원의 이전을 아쉬워하고 있다. 우리는 자본의 요구에 적절히 부합하는 건물을 보며 그것의 현재와 미래를 떠올릴 뿐, 그 공간의 과거를 곱씹어보지는 않을 것이다. 마곡이 그랬다. 내가 친구들과 함께 스케이트를 타던 그 논밭은 이제 흔적도 없이 사라졌다. 그 자리에는 유명한 프랜차이즈 지점들이 들어선 주상복합과 오피스텔들이 즐비하다. 우리는 점차 그 논밭이 있었는지조차 기억하지 못하고 있다. 친구들과 내가 마곡에서 만날 때 우리는 어느 식당이 요즘 유명한지, 어느 상가에 어떤 가게가 새로 생겼는지를 이야기할 뿐, 옛 논밭이 어떠했는지는 회상하지 않는다. 나는 불광동에 위치한 여성정책연구원의 이 건물이 다양한 사람들의 일상과 여러 이야기를 담아내고 축적했으리라 믿어 의심치 않는다. 나 또한 아주 짧지만 그럼에도 기억에 남는 순간들을 이 곳에서 채워나가고 있었다. 그렇기에 기억의 단서조차 남기지 않고 온전히 새로워지고 깔끔해진 현재의 마곡이, 사라질 여성정책연구원의 건물이 아쉬운 것이다. 이것은 그 공간을 통해 다시는 기억의 단서를 되짚을 수 없을 것이라는 확정된 현실, 그리고 예정된 미래에서부터 생겨난 감정이다. 그리고 공간에 쌓인 정동과 기억보다도 우선되는 자본의 힘으로부터 야기된 감정이기도 하다.</p>
+<p>공간을 만들어나가는 주체가 사회라면, 사회에서 살아가는 개인이 가진 정동과 기억은 그 공간을 다시 구성하는 주체이기도 할 것이다. 우리의 사회가 더 이상 백지로부터 출발하지 않아도 충분하다는 가능성을 전제할 수 있다면, 개인들이 채워나갔던 공간을 어떻게 다시 재구성할 수 있을지 고민할 여지가 생긴다. 여성정책연구원의 이전이 결정된 현 상황에서 개인이 정책을 번복할 수는 없을 것이다. 그러나 지금 우리는 지방발전과 공공주택의 필요성이라는 문제의식을 함께 담보한 것을 토대로, 이 건물에 담긴 기억과 감정을 재해석하고 재배치할 수 있을 것이다. 이를 통해 우리는 기억과 이야기가 담긴 이 건물에 정치적이고 개인적인 상상력을 발휘해보고자 한다.</p>
+<div style="margin-top: 48px; padding: 28px 28px 8px; border: 1px solid #B9AE98; background: #FAF6EE">
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">은결</strong> 이 건물의 원형을 살리는 방식으로, 여러 권리 단체 활동가들을 위한 공공임대장이나 비남성 탈가정 청소년을 위한 거주시설을 제안한다.</p>
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">유빈</strong> 동물원처럼 가둬놓고 구경거리로 동물들을 학대하는 것이 아니라, 지금처럼 여러 동물들이 자유롭게 뛰어놀 수 있는, 자연을 사랑하는 사람들이 유랑할 수 있는 생태공원.</p>
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">소현</strong> 바둑테마파크, 혹은 불광 등산러들을 위한 맞춤 휴게공간 ❤️</p>
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">지은</strong> 공동의장에서 입구까지 이어진 엄청난 경사로… 불광에도 있어야 한다 눈썰매장 풀썰매장!!!!!!</p>
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">승연</strong> 연구 단지 건물들의 원형을 살려, 여성·소수자 권리 단체와 시민사회 활동가들이 함께 머물며 일하는 공유공간, 말하자면 '제2의 혁신파크'로 다시 쓰는 상상을 해 본다. 허물지 않고 고쳐 쓰는 방식으로, 연구실은 활동가들의 공공임대 사무실로, 마당과 텃밭은 지역 주민과 함께 쓰는 열린 공간으로. 여정연이 떠난 자리가 혁신파크처럼 또 다른 삶이 들어서는 자리가 되기를 상상해 본다.</p>
+<p style="font-size: 17px; line-height: 1.85"><strong style="font-family: 'IBM Plex Sans KR', sans-serif; color: #2F5E54">예진</strong> 본래 텃밭 옆 작은 기숙사 건물에는 여성사 박물관이 들어설 예정이었다. 무엇을 어떻게 추진할지 다 계획된 채로 무산되어 버렸다는 소문이 있다. 애써 세운 계획이 아까우니 그럼 아주 공간을 넓게 써서 본원 전부를 여성사 박물관으로 만들어 버리는 건 어떨까?</p>
+</div>
+</article>
+</div>
+
+<nav class="pager" aria-label="이전 글과 다음 글">
+<div class="pager__in">
+<a class="pager__link" href="#Vanishing"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">04</span><span class="pager__title">사라지는 자리, 40년 불광동 여정연을 보내며</span></a>
+<a class="pager__link pager__link--next" href="#Walk"><span class="pager__num">06</span><span class="pager__title">곧 떠날 지도</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant" aria-current="page"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<section class="page" id="page-Walk" data-bg="#F4EFE5" hidden>
+<div class="page-inner" style="background: #F4EFE5">
+
+<header class="site-header">
+<div class="site-header__in">
+<button type="button" class="btn-menu" data-menu="open" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>목차</button>
+<a class="home-link" href="#Main">안녕, 여정연</a>
+</div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end">
+<div style="flex: 1 1 420px; min-width: 0">
+<p class="hero-num">06</p>
+<h1 style="margin: 20px 0 24px; font-size: clamp(48px, 8vw, 96px); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">곧 떠날 지도</h1>
+<p class="hero-author">예진</p>
+</div>
+<figure style="flex: 0 1 460px; min-width: 0; margin: 0">
+<img class="photo" src="images/06_walk/hero.jpg" alt="연구원 본원 건물 위에 사진들을 길처럼 이어 붙인 ‘곧 떠날 지도’ 표지">
+</figure>
+</section>
+
+<section class="band">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<div class="prose" style="flex: 1 1 560px; min-width: 0; max-width: 720px">
+<p>이사벨라 버드는 19세기 여성 최초로 영국왕립지리학회 회원이 되었던 여행가입니다. 지도에는 없는 미지의 땅을 향해 말을 타고, 산맥을 넘고, 낯선 언어로 인사를 건네는 모험을 주로 했지요. 세계를 누비며 남긴 그의 탐험기는 지구 곳곳에 포진해 있는데, 우리와는 《조선과 그 이웃 나라들》로 접점이 있습니다. 곧 떠날 조선을 기록한 이방인의 시선은 시대의 격동을 투영하는 창구가 되어 21세기 대한민국에까지 전승되는 역사가 되었어요.</p>
+<p>그리고 21세기가 스물여섯 살이 된 오늘날, 스물아홉 먹은 나는 인생을 모험 비스무리한 쪽으로 내던져 보고자 한국여성정책연구원에 입성하게 됩니다. 일 년 좀 덜 되는 계약직 직함을 달고서요. 이십 대의 끝에 다다르니 한길로만 질주해 왔던 걸음에 제동을 걸고 싶어졌고, 가본 적 없던 길 위에서 어영부영해 볼 다짐도 섰던 탓입니다. 누군가는 그간 해오던 일과 정규직 자리를 고사하고 몇 개월짜리 위촉연구원을 택하는 건 무모하다며 발목을 잡았지만 또 누구는 지금이 딱 도전하기 좋은 때라며 등을 떠밀어 주었습니다. 떠미는 손길에 일단 무작정 걸어나가며 생각했습니다. 지도에 없는 땅이 꼭 먼 데에만 있는 건 아닐지도 모른다고요.</p>
+<p>그렇게 금세 도착한 불광동의 한국여성정책연구원은 공교롭게도 떠날 채비를 하고 있었습니다. 연구원 부지에 주택을 공급하겠다는 정부의 결정으로 오랜 터를 비우고 청사를 옮기게 된 것이지요. 나의 계약도 이 건물의 시간도 끝이 정해져 있었던 셈입니다. 오래 함께할 수 없다는 걸 알면서 시작한 관계라 그런지 처음에는 이 공간을 스쳐가는 배경 정도로만 여겼습니다. 그런데 매일같이 불광행 열차를 타고, 정문 오르막을 넘고, 같은 얼굴들과 인사를 나누다 보니 어느새 이곳이 눈에 밟히는 곳이 되어 있었습니다.</p>
+<p>여정연은 오랫동안 이 땅 여성들의 삶에 대해 한 발 먼저 상상해 온 싱크탱크입니다. 그 역할은 2026년이 된 지금까지도 낡지 않았습니다. 여전히 우리 사회의 평균보다도 신선하고, 때로는 앞서 있지요. 그런데 그 정신을 담아온 공간에는 어느덧 구김살이 졌습니다. 당연한 일이기도 합니다. 쓸어 담은 돈으로 빌딩 한 층 뚝딱 세워 올리는 강남의 모처들과 달리, 이곳은 대한민국 여성사를 한 겹 한 겹 제 몸에 새기는 방식으로 세월을 지내 왔으니까요.</p>
+<p>여성들의 이야기가 켜켜이 쌓인 이 공간에 애정이랄지 미련이랄지 모를 마음이 생겨버린 건 그래서였을 겁니다. 헐릴 날을 받아둔 공간의 이모저모를 나서서 알려주는 이는 없었으므로 내가 직접 내비게이션 속 화살표가 되어 보기로 했습니다. 사라지는 걸 막을 수는 없어도 기억할 수는 있으니까요. 틈날 때마다, 또는 틈을 내서 포장된 도로를 벗어나 보고, 삐걱대는 문을 열어 보고, 이빨 빠진 계단을 올라 보았습니다. 그렇게 이곳을 음미해 온 시간들을 넓게 펼치면 하나의 지도가 될 것 같았습니다.</p>
+<p>보통 지도에는 언젠가 다시 갈 곳을 표시합니다. 다만 나의 경로는 돌아오지 못할 곳에 찍힙니다. 사라질 목적지에 찍는 별표라니 기막히지만, 그럼에도 이 지도의 쓸모를 꼽자면 어떤 게 있을까요? 저마다의 일들로 소란했던 시기에도 묵묵히 지나 온 일상을 되새겨 준대도 좋겠고, 어린 날 다녔던 모교의 폐교 소식을 들었을 때처럼 아쉬운 심정을 달래 준대도 참 좋겠습니다. 그러고 보면 지도 위의 점들은 기대감인 동시에 그리움이고, 모르는 미래를 향한 불안감이자 모험심 같습니다. 모험의 첫 기지로 삼은 곳이 나처럼 이방인이 될 준비를 하던 공간이었다는 건 다시 봐도 신기한 일이에요. 이사벨라를 따라 나도 이곳에 말을 건네 봅니다. 우리 각자의 새 터에서도 무사히 잘 걸어가 보자고요. 곧 떠날 사람이 곧 떠날 곳에 전하는 안녕, <em>곧 떠날 지도</em>입니다.</p>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="walk-route">
+<h2 class="walk-title">⚀ 오늘도 해가 뜨네.. 회사 뜰까? : 그래도 가야지 출근길</h2>
+<p class="route">🗺️ 정문 경비실 → 나무터널 → 안녕히 가세요 차단기 → 연구원 본원</p>
+<img class="photo photo--narrow" src="images/06_walk/commute_01.jpg" alt="낙엽 깔린 보도블록 위의 발끝과 출근길 사진 조각들">
+<div class="prose" style="max-width: 720px">
+<p>연구원 사람들에게 이곳에서 가장 사랑하는 공간이 어디인지 물으면 다들 빼먹지 않고 언급하는 장소가 있습니다. 바로 우리 원의 정문을 둘러싼 나무 터널이지요. 불광역 2번 출구에서 사거리 큰 길 따라 걷다 보면 [한국여성정책연구원] 팻말이 걸린 정문이 보입니다. 그리고 그 다음은 한없는 오르막길…. 처음 면접 보러 온 날에는 정문을 넘어서는 것부터가 주저스럽더니, 이제는 경비 초소를 향해 커다랗게 인사를 하고 드리워진 가로수를 올려다 볼 만큼 등반에 도가 텄습니다. 초소를 지나면 왼편에 안내도가 있고, 조금 더 오르면 본원과 공동의장 방향을 일러주는 화살표들을 만납니다. 차단기를 지날 즈음이면 살짝 숨이 차오르는데요. 그때 고개를 들어 본원을 바라보면, 겹치고 비껴 자란 나무 창문 너머로 마름모꼴 하늘이 열립니다. 날씨와 시간에 따라 배경은 매 순간 달라지는데 마름모 중앙에 선 본원의 모습은 늘상 그대로인 게, 고백하자면 괜히 안심이었습니다.</p>
+<p>성별영향평가센터 동료인 유빈과는 면접이 끝나고 이 길을 함께 걸어 내려간 전적이 있습니다. 나보다 한 순서 먼저 발언권을 얻었던 유빈이 나와 같은 전공자라는 걸 알게 된 순간의 반가움이, 나를 이곳에서 일할 수 있게 도와주었다고도 생각합니다. 면접장을 나와서는 내가 말을 잘하는 게 인상 깊었다며 번호까지 물어봐 주었지요. 쪼그라들었던 어깨를 다림질해 준 마음이 그날의 모든 것을 완성했습니다. 오르막을 거슬러 걸으며 나누었던 대화들이 처음이자 마지막이 아니게 되어 기뻤다는 감회를 전합니다. 그리고 바야흐로 첫 출근. 어떤 일이 펼쳐질까 고대하며 오르던 길목을 앞서가던 사람이 있었으니 그건 사실 은결이었습니다. 질끈 반묶음한 뒤통수에 거북이 등딱지 같은 백팩을 멘 모습이 연구원과 잘 어울려서, 단번에 훌륭한 연구자일 것을 알아보았습니다. 이후 효진과도 함께한 산책길에 또다시 이 길을 거꾸로 걸어나가며, 나는 한참 낯을 가리면서도 울창한 터널 틈새로 쪼개지는 햇살들이 참 따뜻하다고, 그걸 핑계 삼아 한 마디씩 말을 얹었던 것 같습니다.</p>
+</div>
+<div class="gallery gallery--swipe">
+<img src="images/06_walk/commute_02.jpg" alt="본원으로 이어지는 나무 터널과 사진 조각들">
+<img src="images/06_walk/commute_03.jpg" alt="나무 터널 위에 그린 픽셀 그림">
+<img src="images/06_walk/commute_04.jpg" alt="가을빛으로 물든 나무 사이로 열린 하늘">
+<img src="images/06_walk/commute_05.jpg" alt="오르막길 위에 그린 출근길 그림">
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="walk-route">
+<h2 class="walk-title">⚁ 센치한 기분엔 나무 벤치를…</h2>
+<p class="route">🗺️ 지하 1층 중정 → 흡연 구역 옆 비밀의 계단 → 공동의장 앞 동산 → 나무 벤치!</p>
+<img class="photo photo--narrow" src="images/06_walk/bench_01.jpg" alt="벽돌 계단과 나무 벤치로 가는 길을 담은 사진 조각들">
+<div class="prose" style="max-width: 720px">
+<p>업무를 예상보다 빠르게 끝내고 늘어지는 평일 오후는 달콤하지만서도 버겁습니다. 남은 시간 동안 뭘 해야 하지? 잔업을 해치워도 되고 여유공간에서 눈을 붙여도 되고 자료실에 가서 책을 빌려도 되는데. 주로 하게 되는 선택은 지하 1층으로 내려가 네모난 앞뜰을 하릴없이 구경하는 일입니다. 풀잎이 바람에 흔들리면 난 순간 회사원이 아니라 멋드러진 유원지의 여행객이라도 된 듯합니다. 몰래 나온 산보도 이만큼 즐거울 수 있다는 감상을 안고 수풀 속의 흡연구역을 지나면, 끝에 다다랐을 때 이세계가 펼쳐지지 않으면 섭섭할 법한 벽돌 계단이 모습을 드러냅니다. 사실 공동의장으로 이어지는 아스팔트 길과 낮은 동산 하나가 있을 뿐이지만요. 그래도 말이죠. 동산 위를 잘 살펴보면 말입니다. 앉음직스러운 나무 벤치가 무려 두 개나 있습니다. 나무결을 쓸어내려도 손에 가시 박히지 않을 만큼 매끈매끈 닳은 벤치입니다. 낭만적이죠?</p>
+<p>그러니까 구체적으로 무엇이 낭만이냐면, 회사에 이런 공간이 있다는 사실 자체가 그렇습니다. 고개를 치켜들지 않는 이상 아무도 못 볼 곳에 벤치가 숨어 있고, 앉으면 나무가 만든 알파벳 H 뒤편으로 탁 트인 풍경이 보이거든요. 절로 후, 하고 크게 숨이 터질 정도로요. 새벽녘 편의점 의자의 효능과 마찬가지로 여기 앉아서는 몇 시간이고 속마음을 터놓게 됩니다. 유일한 동갑내기인 회정과는 잠시간 친구가 되어, 박사 유학과 시덥잖은 밈과 서로를 몰랐던 과거에 대해 이야기했습니다. 언젠가 소현과도 함께 했는데, 나를 몹시 좋아하는 소현의 마음이 어디서 비롯되었나 궁금했지만 묻지를 못하던 참이었습니다. 벤치에 앉으니 희한하게 용기가 나 낯간지러운 대화를 나눴던 기억이 납니다. 한창 다큐멘터리 수업을 듣던 유민을 데려갔을 때는 벤치가 눅눅해 앉을 수조차 없는 장마철이었습니다. 그런데도 굳이 데려간 건, 유민의 다감한 시선을 빌려 이곳을 꼭 담고 싶은 흑심 때문이었던 것 같습니다. 벤치에 앉은 셈치고 한 가지 더 고백해 볼까요. 본원 대강당 쪽문을 통해 이곳으로 가는 방법도 있지만, 굳이 지하 1층으로 빙 둘러 찾았던 이유는…. 아래 층 동료들을 한 번쯤 더 마주치면 좋겠다는 애정이었음을요.</p>
+</div>
+<div class="gallery gallery--slider gallery--peek">
+<img src="images/06_walk/bench_02.jpg" alt="벽돌 건물 옆 수풀 사이로 난 좁은 길">
+<img src="images/06_walk/bench_03.jpg" alt="동산으로 오르는 벽돌 계단에 앉은 발끝">
+<img src="images/06_walk/bench_04.jpg" alt="나무 사이로 이어지는 벽돌 계단">
+<img src="images/06_walk/bench_05.jpg" alt="건물 뒤편에 쌓인 물건들">
+<img src="images/06_walk/bench_06.jpg" alt="동산 위 소나무 너머로 보이는 동네 풍경">
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="walk-route">
+<h2 class="walk-title">⚂ 둘러보세요 여정연의 숲</h2>
+<div class="route">
+<p>🗺️ 『 첫 번째 』 양성평등진흥원 주차장 뒷길 → 풀숲의 흡연구역 → 여성정책연구원 텃밭</p>
+<p>🗺️ 『 두 번째 』 여성정책연구원 놀이터 뒷길 → 짧은 나무 데크길 → 양성평등진흥원 뒤켠</p>
+</div>
+<img class="photo photo--narrow" src="images/06_walk/trail_01.jpg" alt="숲길을 걷는 뒷모습과 둘레길 사진 조각들" style="max-width: 460px">
+<div class="prose" style="max-width: 720px">
+<p>우리 원에는 고양이도 살고 강아지도 삽니다. 만나려면 정말이지 모험을 해야 한다고 믿었는데, 텃밭 담장에 보란 듯 안내도가 붙어 있다는 사실은 바삭바삭 낙엽 밟히는 가을을 맞이해서야 알게 되었습니다. 양성평등진흥원에서부터 본원 놀이터 뒷길까지를 넓게 에두르는 둘레길 이야기입니다. 여름을 목전에 둔 오월이었던가, 가던 길만 가다 보니 대뜸 그런 게 궁금해지더군요. 양평원 주차장 샛길로 쭈욱 걸어 나가면 어디가 나올까? 아파트 단지로 나갈 수 있을까, 북한산 등산로로 이어질까? 승연의 손을 잡고 호기롭게 들어선 통로는 비밀의 화원을 빼닮은 양평원 흡연구역으로, 풀과 꽃이 뒤엉켜 어지러운 계단으로, 뱀과 고라니와 개를 조심해야만 하는 울퉁불퉁 산길로 이어지다 본원 기숙사 뒤쪽 나무 데크로 나를 뱉어냈습니다. 실은 여러모로 겁이 나서 중간에 되돌아가고도 싶었는데요. 용감무쌍하고 길도 잘 찾는 승연이 이 길 분명 정문 쪽으로 이어질 것 같아요 단언했고, 마침 반대편에서 올라오는 선생님과도 마주친 덕에 무덤덤한 척 모험을 끝마칠 수 있었습니다.</p>
+<p>역시 나는 고독하게 혼자만의 탐험을 즐기는 부류는 아니었던 모양으로, 둘레길를 발견한 이래로 보물섬이라도 발견한 양 아는 모든 이들을 데려갔습니다. 작게 트인 길이 떠들썩한 소음으로 부풀어 오르는 모양새가 좋더군요. 태어나 처음 보는 꽃의 이름을 찾아내고 보리수인지 오미자인지 모를 열매를 입에 털어 넣으며 소풍 나온 아이들처럼 시간을 보냈습니다. 여름이 되니 어쩔 수 없이 자주 찾지는 못하게 되었는데, 그 와중에도 지은과 손 선풍기 챙겨 둘레길을 왕복했던 하루가 있었습니다. 늘 수다스러운 지은이지만 그로서도 어떤 농담이 떠오르지 않는 때가 있겠지요. 러브버그가 기승을 부리기 전 매미도 울지 않아 조용하던 숲길에서, 구태여 입 열지 않아도 편안했던 산책이 마음에 들었다는 회상입니다.</p>
+</div>
+<div class="gallery gallery--thumbs">
+<img src="images/06_walk/trail_02.jpg" alt="덩굴 아래 붙어 있는 둘레길 안내도">
+<img src="images/06_walk/trail_03.jpg" alt="양성평등진흥원 건물과 주차장">
+<img src="images/06_walk/trail_04.jpg" alt="고양이 밥그릇을 부탁하는 안내문">
+<img src="images/06_walk/trail_05.jpg" alt="손바닥 위의 작은 꽃과 빨간 열매">
+<img src="images/06_walk/trail_06.jpg" alt="수풀 사이로 난 산길">
+<img src="images/06_walk/trail_07.jpg" alt="벽돌 건물 옆 숲길">
+<img src="images/06_walk/trail_08.jpg" alt="나무 데크로 이어지는 계단">
+<img src="images/06_walk/trail_09.jpg" alt="텃밭에 자란 채소">
+</div>
+</div>
+</section>
+
+<section class="band">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<div class="prose" style="flex: 1 1 560px; min-width: 0; max-width: 720px">
+<p>이 글을 마무리하는 지금은 십일월, 단풍 구경도 이제 끝물이라는 늦가을입니다. 처음 정문 오르막을 오르던 사월 초순의 나는 이곳에서 어떤 길을 걷게 될지 전혀 몰랐습니다. 지도에 없는 땅은 생각보다 가까이 있었고, 그 땅은 금세 즐겨찾기로 빼곡해졌습니다. 머문 시간이 무색하게도 그새 몸에 익은 동선들과 못 보면 허전한 동료들이 생겼습니다. 그걸 떠올리면 이 지도의 종착점에 다다르기 직전이란 걸 모르고만 싶어져 자꾸 눈을 질끈 감게 됩니다.</p>
+<p>사실 세상에는 끝이랄 게 없습니다. 지구는 둥그니까요. 그런데 문득 궁금해져서 매일 쓰는 지도 앱에서 지도의 끝을 찾아본 적이 있습니다. 화면을 계속 밀어 보니 어느 나라의 절반쯤에서 더는 스크롤이 되지 않더군요. 늘 쓰던 지도에도 끝이 있었던 겁니다. 그렇다면 곧 떠날 곳에 대한 미련을 가득 담은 이 지도도, 용기내어 여기서 마무리해도 괜찮지 않을까요. 이번만큼은 눈 감지 않고 길의 끝까지 선을 그어 보려 합니다. 우리가 함께 찍어 둔 별표들은 각자의 다음 지도 위로 옮겨 갈 거라 믿으면서요. 산뜻한 이별이란 없는 거라면, 마음껏 질척이며 인사해 봅시다.</p>
+<p style="margin-top: 48px; font-size: 32px; line-height: 1.6; font-weight: 700; color: var(--green)"><em>안녕, 여정연!</em></p>
+</div>
+</div>
+</section>
+
+<nav class="pager" aria-label="이전 글과 다음 글">
+<div class="pager__in">
+<a class="pager__link" href="#Vacant"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">05</span><span class="pager__title">지워버린 공간과 기억의 방향성</span></a>
+<a class="pager__link pager__link--next" href="#Main"><span class="pager__num">HOME</span><span class="pager__title">안녕, 여정연</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+</div>
+</nav>
+
+<div class="toc-layer" hidden>
+<div class="toc-wrap">
+<nav class="toc" aria-label="목차">
+<div class="toc__head"><span class="toc__label">목차</span><button type="button" class="toc__close" aria-label="목차 닫기" data-menu="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="toc__item toc__item--home" href="#Main"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5E54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="toc__text"><span class="toc__title">안녕, 여정연</span><span class="toc__by">메인</span></span></a>
+<a class="toc__item" href="#Editorial"><span class="toc__num">01</span><span class="toc__text"><span class="toc__title">지나가며 작별 인사하기</span><span class="toc__by">지은</span></span></a>
+<a class="toc__item" href="#Objects"><span class="toc__num">02</span><span class="toc__text"><span class="toc__title">남겨진 것들은 어디로 가나</span><span class="toc__by">유빈 · 소현</span></span></a>
+<a class="toc__item" href="#Interview"><span class="toc__num">03</span><span class="toc__text"><span class="toc__title">진흥로 225 - 이곳에 있는 목소리</span><span class="toc__by">지은 · 예진 · 승연</span></span></a>
+<a class="toc__item" href="#Vanishing"><span class="toc__num">04</span><span class="toc__text"><span class="toc__title">사라지는 자리, 40년 불광동 여정연을 보내며</span><span class="toc__by">승연</span></span></a>
+<a class="toc__item" href="#Vacant"><span class="toc__num">05</span><span class="toc__text"><span class="toc__title">지워버린 공간과 기억의 방향성</span><span class="toc__by">은결</span></span></a>
+<a class="toc__item" href="#Walk" aria-current="page"><span class="toc__num">06</span><span class="toc__text"><span class="toc__title">곧 떠날 지도</span><span class="toc__by">예진</span></span></a>
+</nav>
+<button type="button" class="toc__scrim" aria-label="목차 닫기" data-menu="close"></button>
+</div>
+</div>
+
+</div>
+</section>
+<script src="js/main.js"></script>
+</body>
+</html>

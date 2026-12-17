@@ -1,0 +1,38 @@
+<main class="cover">
+<h1 class="cover__title">안녕, 여정연</h1>
+<hr class="cover__line">
+<div class="cover__body">
+<!-- 방명록 입력: 연결 정보는 아래 data- 속성. data-api 가 비어 있으면 예시 글이 보이는 임시 화면으로 동작한다.
+     data-api       응답 시트에 붙인 Apps Script 웹 앱 주소 (https://script.google.com/macros/s/…/exec) — 보내기·목록 읽기
+     data-form-url  구글 폼 주소 — 전송이 안 될 때 보여 주는 보조 창구 (기관망에서는 막혀 있음) -->
+<section class="guestbook" aria-labelledby="guestbook-title"
+  data-api="https://script.google.com/macros/s/AKfycbxwJ-SYA4KTAHuKnktpb7ypqQz_Q_ZjHeKOQDgs7MevdsxEGZQki7boBPwvb9eJLpsE/exec"
+  data-form-url="https://docs.google.com/forms/d/e/1FAIpQLScgdAsf_HqMv2beq_4nxAdHno3jRAHkSt884v7CjSMQ8IceIQ/viewform">
+<h2 class="guestbook__title" id="guestbook-title">남기는 말</h2>
+<p class="guestbook__note">여정연에 남기고 싶은 말을 적어 주세요. 남긴 말은 아래 방명록에 바로 나타나요. 링크를 아는 분은 누구나 볼 수 있어요.</p>
+<form class="guestbook__form" novalidate>
+<label class="guestbook__field"><span class="guestbook__label">이름</span><input name="name" maxlength="30" autocomplete="name" required></label>
+<label class="guestbook__field guestbook__field--message"><span class="guestbook__label">남기는 말</span><textarea name="message" rows="5" maxlength="1000" required></textarea></label>
+<input class="guestbook__hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="guestbook__actions">
+<p class="guestbook__status" role="status"></p>
+<button type="submit" class="guestbook__submit">남기기</button>
+</div>
+</form>
+</section>
+<div class="cover__side">
+<figure class="cover__figure">
+<img src="images/00_main/introduce.png" alt="함께 떠날 사람들 — 연구원 건물 단면 그림. 112호 지은, 110호 예진·유빈, B124호 소현·은결·유민·효진·회정, 계단 위 공동의장 승연." width="1500" height="1080">
+</figure>
+<a class="cover__next" href="#Editorial">
+<span class="cover__num">01</span>
+<span class="cover__label">지나가며 작별 인사하기 →</span>
+</a>
+</div>
+</div>
+<section class="guestbook-wall" aria-labelledby="guestbook-wall-title">
+<h2 class="guestbook-wall__title" id="guestbook-wall-title">남겨진 말</h2>
+<div class="guestbook__list" role="list"></div>
+<button type="button" class="guestbook__more" hidden>더 보기</button>
+</section>
+</main>

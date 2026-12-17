@@ -1,0 +1,12 @@
+{
+  "site_title": "안녕, 여정연",
+  "main": { "id": "Main", "file": "pages/00_main.html", "bg": "#F2EBDD", "toc_sub": "메인" },
+  "articles": [
+    { "id": "Editorial", "num": "01", "title": "지나가며 작별 인사하기", "authors": "지은", "file": "pages/01_editorial.html" },
+    { "id": "Objects", "num": "02", "title": "남겨진 것들은 어디로 가나", "authors": "유빈 · 소현", "file": "pages/02_objects.html" },
+    { "id": "Interview", "num": "03", "title": "진흥로 225 - 이곳에 있는 목소리", "authors": "지은 · 예진 · 승연", "file": "pages/03_interview.html" },
+    { "id": "Vanishing", "num": "04", "title": "사라지는 자리, 40년 불광동 여정연을 보내며", "authors": "승연", "file": "pages/04_vanishing.html" },
+    { "id": "Vacant", "num": "05", "title": "지워버린 공간과 기억의 방향성", "authors": "은결", "file": "pages/05_vacant.html" },
+    { "id": "Walk", "num": "06", "title": "곧 떠날 지도", "authors": "예진", "file": "pages/06_walk.html" }
+  ]
+}
