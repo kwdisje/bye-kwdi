@@ -63,9 +63,12 @@ def pager(articles, i, home_id="Main"):
         t = "" if is_placeholder(prev["title"]) else f'<span class="pager__title">{esc(prev["title"])}</span>'
         links.append(f'<a class="pager__link" href="#{prev["id"]}"><span class="pager__arrow" aria-hidden="true">←</span>'
                      f'<span class="pager__num">{prev["num"]}</span>{t}</a>')
+    else:   # 첫 글 → 메인(홈)으로 돌아가기
+        links.append(f'<a class="pager__link" href="#{home_id}"><span class="pager__arrow" aria-hidden="true">←</span>'
+                     f'<span class="pager__title">HOME으로 돌아가기</span></a>')
     if nxt is None:
         links.append(f'<a class="pager__link pager__link--next" href="#{home_id}">'
-                     f'<span class="pager__num">HOME</span><span class="pager__title">안녕, 여정연</span>'
+                     f'<span class="pager__num">HOME</span><span class="pager__title">안녕, 여정연에 답글 남기러 가기</span>'
                      f'<span class="pager__arrow" aria-hidden="true">→</span></a>')
     elif nxt is not articles[i]:
         # 화살표는 제목과 분리해 두어야 제목이 두 줄이 돼도 화살표가 혼자 줄바꿈되지 않는다
@@ -73,7 +76,7 @@ def pager(articles, i, home_id="Main"):
         links.append(f'<a class="pager__link pager__link--next" href="#{nxt["id"]}">'
                      f'<span class="pager__num">{nxt["num"]}</span>{t}'
                      f'<span class="pager__arrow" aria-hidden="true">→</span></a>')
-    label = "이전 글과 다음 글" if prev else "다음 글"
+    label = "이전 글과 다음 글" if prev else "메인과 다음 글"
     return (f'<nav class="pager" aria-label="{label}">\n<div class="pager__in">\n'
             + "\n".join(links) + '\n</div>\n</nav>')
 

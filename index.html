@@ -22,6 +22,11 @@
 
 <main class="cover">
 <h1 class="cover__title">안녕, 여정연</h1>
+<div class="cover__intro">
+<p>만우절에 거짓말처럼 근무를 시작한 사람들이, 여정연 이전 소식을 듣고 뜻과 마음을 모았습니다. 이곳을 글과 사진으로나마 붙잡아 보기로 했습니다. 연구원을 구석구석 탐험하고 이곳의 역사와 재개발의 의미를 돌아보며 완성된 글과 사진입니다. 무슨 내용일지 궁금하지 않으신가요?</p>
+<p>프로젝트를 마무리 지을 때까지도 연구원 이전은 베일에 가려진 코끼리(?)였는데, 웹진을 공개하는 지금은 공식적인 코끼리가 되어버렸습니다. 그래서 조심스러운 마음도 있습니다만, 이렇게도 이해하고 기억하고자 하는 시도였음을 보여드리고자 합니다.</p>
+<p>분주한 연말, 잠깐 숨을 돌리는 시간에 이 프로젝트가 가닿길 바랍니다.</p>
+</div>
 <hr class="cover__line">
 <div class="cover__body">
 <!-- 방명록 입력: 연결 정보는 아래 data- 속성. data-api 가 비어 있으면 예시 글이 보이는 임시 화면으로 동작한다.
@@ -31,7 +36,7 @@
   data-api="https://script.google.com/macros/s/AKfycbxwJ-SYA4KTAHuKnktpb7ypqQz_Q_ZjHeKOQDgs7MevdsxEGZQki7boBPwvb9eJLpsE/exec"
   data-form-url="https://docs.google.com/forms/d/e/1FAIpQLScgdAsf_HqMv2beq_4nxAdHno3jRAHkSt884v7CjSMQ8IceIQ/viewform">
 <h2 class="guestbook__title" id="guestbook-title">남기는 말</h2>
-<p class="guestbook__note">여정연에 남기고 싶은 말을 적어 주세요. 남긴 말은 아래 방명록에 바로 나타나요. 링크를 아는 분은 누구나 볼 수 있어요.</p>
+<p class="guestbook__note">남기고 싶은 말을 적어 주세요. 남긴 말은 잠시 후 아래 방명록에 나타납니다.<br>(수정이나 비공개를 원하시는 경우 신지은/sje1040@kwdimail.re.kr/7287로 연락주세요.)</p>
 <form class="guestbook__form" novalidate>
 <label class="guestbook__field"><span class="guestbook__label">이름</span><input name="name" maxlength="30" autocomplete="name" required></label>
 <label class="guestbook__field guestbook__field--message"><span class="guestbook__label">남기는 말</span><textarea name="message" rows="5" maxlength="1000" required></textarea></label>
@@ -110,8 +115,9 @@
 </div>
 </section>
 
-<nav class="pager" aria-label="다음 글">
+<nav class="pager" aria-label="메인과 다음 글">
 <div class="pager__in">
+<a class="pager__link" href="#Main"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__title">HOME으로 돌아가기</span></a>
 <a class="pager__link pager__link--next" href="#Objects"><span class="pager__num">02</span><span class="pager__title">남겨진 것들은 어디로 가나</span><span class="pager__arrow" aria-hidden="true">→</span></a>
 </div>
 </nav>
@@ -630,7 +636,7 @@
 <nav class="pager" aria-label="이전 글과 다음 글">
 <div class="pager__in">
 <a class="pager__link" href="#Vacant"><span class="pager__arrow" aria-hidden="true">←</span><span class="pager__num">05</span><span class="pager__title">지워버린 공간과 기억의 방향성</span></a>
-<a class="pager__link pager__link--next" href="#Main"><span class="pager__num">HOME</span><span class="pager__title">안녕, 여정연</span><span class="pager__arrow" aria-hidden="true">→</span></a>
+<a class="pager__link pager__link--next" href="#Main"><span class="pager__num">HOME</span><span class="pager__title">안녕, 여정연에 답글 남기러 가기</span><span class="pager__arrow" aria-hidden="true">→</span></a>
 </div>
 </nav>
 

@@ -126,7 +126,10 @@ div.route { display: flex; flex-direction: column; gap: 8px; }
 
 /* 메인(표지): 제목 → 구분선 → [남기는 말 입력 | 소개 그림 + 01번 바로가기] → 남겨진 말(방명록 목록) */
 .cover { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 32px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; }
-.cover__title { margin: 0 0 40px; font-size: clamp(56px, 10vw, 128px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; word-break: keep-all; color: var(--green); }
+.cover__title { margin: 0 0 32px; font-size: clamp(56px, 10vw, 128px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; word-break: keep-all; color: var(--green); }
+.cover__intro { max-width: 720px; margin: 0 0 40px; }   /* 제목 아래 소개 글: 본문(18px)보다 조금 작게 */
+.cover__intro p { margin: 0 0 1em; font-size: 16px; line-height: 1.9; word-break: keep-all; color: var(--ink); }
+.cover__intro p:last-child { margin-bottom: 0; }
 .cover__line { width: 100%; margin: 0 0 48px; border: 0; border-top: 2px solid var(--green); }
 .cover__body { display: flex; flex-wrap: wrap; gap: 32px 40px; align-items: stretch; margin: 0 0 56px; }
 .cover__side { flex: 0 0 50%; display: flex; flex-direction: column; align-items: flex-end; gap: 24px; margin-left: auto; }   /* 그림 폭: 여기 % 를 바꾼다 */
@@ -140,7 +143,7 @@ div.route { display: flex; flex-direction: column; gap: 8px; }
 /* 메인 방명록 — 입력 칸(그림 왼쪽, 그림+버튼 높이에 맞춤) · 목록(아래 전체 폭 카드). 동작은 js/main.js 맨 아래 */
 .guestbook { flex: 1 1 0; min-width: 280px; display: flex; flex-direction: column; padding: 24px; box-sizing: border-box; background: var(--card); border: 1px solid var(--line-2); }
 .guestbook__title { margin: 0 0 4px; font-size: 24px; line-height: 1.4; font-weight: 700; color: var(--green); }
-.guestbook__note { margin: 0 0 16px; font-family: var(--sans); font-size: 13px; line-height: 1.7; color: var(--muted); word-break: keep-all; }
+.guestbook__note { overflow-wrap: anywhere; margin: 0 0 16px; font-family: var(--sans); font-size: 13px; line-height: 1.7; color: var(--muted); word-break: keep-all; }
 .guestbook__form { flex: 1; display: flex; flex-direction: column; gap: 12px; }
 .guestbook__field { display: flex; flex-direction: column; gap: 4px; }
 .guestbook__field--message { flex: 1; }
