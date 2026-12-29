@@ -51,6 +51,34 @@
   route();
 })();
 
+// 읽은 정도 막대: 글을 어디까지 읽었는지 헤더 아래 초록 선으로 보여 준다 (휴대폰에서만 보임 — style.css 의 .read-bar)
+// 이전/다음 글 버튼이 화면 아래에 나타나는 때를 100%로 본다. 이 버튼이 없는 메인에는 넣지 않는다.
+(function () {
+  var items = [];
+  document.querySelectorAll('.page').forEach(function (sec) {
+    var head = sec.querySelector('.site-header'), pager = sec.querySelector('.pager');
+    if (!head || !pager) return;
+    var bar = document.createElement('div');
+    bar.className = 'read-bar'; bar.setAttribute('aria-hidden', 'true');
+    head.appendChild(bar);
+    items.push({ sec: sec, bar: bar, pager: pager });
+  });
+  function update() {
+    items.forEach(function (it) {
+      if (it.sec.hidden) return;
+      var end = it.pager.getBoundingClientRect().top + window.scrollY - window.innerHeight;
+      var read = end > 0 ? Math.max(0, Math.min(1, window.scrollY / end)) : 1;
+      it.bar.style.transform = 'scaleX(' + read + ')';
+    });
+  }
+  var raf = 0;
+  function later() { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }
+  window.addEventListener('scroll', later, { passive: true });
+  window.addEventListener('resize', later);
+  window.addEventListener('hashchange', later);
+  update();
+})();
+
 // 사진 갤러리: .gallery 안의 <img>들을 넘겨보기 UI로 바꾼다 (css/style.css 의 갤러리 설명 참고)
 (function () {
   document.querySelectorAll('.gallery').forEach(function (g) {
