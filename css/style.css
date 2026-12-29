@@ -250,6 +250,9 @@ div.route { display: flex; flex-direction: column; gap: 8px; }
 .gallery--thumbs .gallery__track::-webkit-scrollbar { display: none; }
 .gallery--slider .gallery__track > img,
 .gallery--thumbs .gallery__track > img { width: 100%; height: clamp(280px, 62vw, 620px); object-fit: contain; }
+/* gallery--landscape (slider와 함께): 가로 사진(1260×891)만 있을 때. 위아래 빈 띠 없이 폭을 다 쓴다 */
+.gallery--landscape { width: 100%; max-width: 720px; margin-inline: auto; }
+.gallery--landscape .gallery__track > img { height: auto; aspect-ratio: 1260 / 891; object-fit: cover; }
 /* gallery--peek (slider와 함께): 가운데 사진 양옆으로 이전/다음 사진이 흐리게 걸쳐 보인다 */
 .gallery--peek .gallery__track { gap: 12px; padding: 0 12%; scroll-padding: 0 12%; background: none; }
 .gallery--peek .gallery__track > img { width: 76%; background: #EAE2D3; opacity: 0.35; transition: opacity 0.3s; cursor: pointer; }
